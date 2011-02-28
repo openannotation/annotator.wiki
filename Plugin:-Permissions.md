@@ -25,6 +25,7 @@ annotator.addPlugin('Permissions', {
 
 By default all annotations are publicly viewable/editable/deleteable. We can set our own permissions using the options object.
 
+```javascript
     var annotator = $('#content').annotator().data('annotator');
     annotator.addPlugin('Permissions', {
       user: 'Alice',
@@ -35,6 +36,7 @@ By default all annotations are publicly viewable/editable/deleteable. We can set
         'admin':  ['Alice']
       }
     });
+```
 
 Now only our current user can edit the annotations but anyone can view them.
 
@@ -46,6 +48,7 @@ The options object allows you to completely define the way permissions are handl
 
 This value sets the current user and will be attached to all newly created annotations. It can be as simple as a username string or if your users objects are more complex an object literal.
 
+```javascript
     // Simple example.
     annotator.addPlugin('Permissions', {
       user: 'Alice'
@@ -59,6 +62,7 @@ This value sets the current user and will be attached to all newly created annot
         location: 'Brighton, UK'
       }
     });
+```
 
 If you do decide to use an object for your user as well as permissions you'll need to also provide `userId` and `userString` callbacks. See below for more information.
 
@@ -75,6 +79,7 @@ Each action should be an array of tokens. An empty array means that anyone can p
 
 Here's a simple example of setting the permissions so that only the current user can perform all actions:
 
+```javascript
     annotator.addPlugin('Permissions', {
       user: 'Alice',
       permissions: {
@@ -84,23 +89,26 @@ Here's a simple example of setting the permissions so that only the current user
         'admin':  ['Alice']
       }
     });
-
+```
 Or here is an example using numerical user ids:
 
-    annotator.addPlugin('Permissions', {
-      user: {id: 6, name:'Alice'},
-      permissions: {
-        'read':   [6],
-        'update': [6],
-        'delete': [6],
-        'admin':  [6]
-      }
-    });
+```javascript
+annotator.addPlugin('Permissions', {
+  user: {id: 6, name:'Alice'},
+  permissions: {
+    'read':   [6],
+    'update': [6],
+    'delete': [6],
+    'admin':  [6]
+  }
+});
+```
 
 #### userId(user)
 
 This is a callback that accepts a `user` parameter and returns the identifier. By default this assumes you will be using strings for your ids and simply returns the parameter. However if you are using a user object you'll need to implement this:
 
+```javascript
     annotator.addPlugin('Permissions', {
       user: {id: 6, name:'Alice'},
       userId: function (user) {
@@ -109,11 +117,13 @@ This is a callback that accepts a `user` parameter and returns the identifier. B
     });
     // When called.
     userId({id: 6, name:'Alice'}) // => Returns 6
+```
 
 #### userString(user)
 
 This is a callback that accepts a `user` parameter and returns the human readable name for display. By default this assumes you will be using a string to represent your users name and id so simply returns the parameter. However if you are using a user object you'll need to implement this:
 
+```javascript
     annotator.addPlugin('Permissions', {
       user: {id: 6, name:'Alice'},
       userString: function (user) {
@@ -122,6 +132,7 @@ This is a callback that accepts a `user` parameter and returns the human readabl
     });
     // When called.
     userString({id: 6, name:'Alice'}) // => Returns 'Alice'
+```
 
 #### userAuthorize(user, token)
 
@@ -129,6 +140,7 @@ This is another callback that allows you to implement your own authorization log
 
 The default implementation assumes that the user is a simple string and the tokens used are also strings so simply checks that one equals the other.
 
+```javascript
     // This is the default implementation as an example.
     annotator.addPlugin('Permissions', {
       user: 'Alice',
@@ -139,9 +151,11 @@ The default implementation assumes that the user is a simple string and the toke
     // When called.
     userAuthorize('Alice', 'Alice') // => Returns true
     userAuthorize('Alice', 'Bob')   // => Returns false
+```
 
 A more complex example might involve you wanting to have a groups property on your user object. If the user is a member of the 'Admin' group they can perform any action on the annotation. This might be implemented like so:
 
+```javascript
     // This is the default implementation as an example.
     annotator.addPlugin('Permissions', {
       user: {
@@ -175,4 +189,4 @@ A more complex example might involve you wanting to have a groups property on yo
     
     // When called by the owner.
     userAuthorize({ id: 6, group: 'user' },  6)              // => Returns true
-
+```
