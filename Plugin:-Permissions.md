@@ -69,7 +69,7 @@ Permissions set who is allowed to do what to your annotations. There are four ac
 
 Each action should be an array of tokens. An empty array means that anyone can perform that action. Generally the token will just be the users id. If you need something more complex (like groups) you can use your own syntax and provide a `userAuthorize` callback with your options.
 
-Here's a simple example of setting the permissions so that only the current user can perform all actions.
+Here's a simple example of setting the permissions so that only the current user can perform all actions:
 
     annotator.addPlugin('Permissions', {
       user: 'Alice',
@@ -81,9 +81,94 @@ Here's a simple example of setting the permissions so that only the current user
       }
     });
 
-#### userId
+Or here is an example using numerical user ids:
 
-#### userString
+    annotator.addPlugin('Permissions', {
+      user: {id: 6, name:'Alice'},
+      permissions: {
+        'read':   [6],
+        'update': [6],
+        'delete': [6],
+        'admin':  [6]
+      }
+    });
 
-#### userAuthorize
+#### userId(user)
+
+This is a callback that accepts a `user` parameter and returns the identifier. By default this assumes you will be using strings for your ids and simply returns the parameter. However if you are using a user object you'll need to implement this:
+
+    annotator.addPlugin('Permissions', {
+      user: {id: 6, name:'Alice'},
+      userId: function (user) {
+        return user.id;
+      }
+    });
+    // When called.
+    userId({id: 6, name:'Alice'}) // => Returns 6
+
+#### userString(user)
+
+This is a callback that accepts a `user` parameter and returns the human readable name for display. By default this assumes you will be using a string to represent your users name and id so simply returns the parameter. However if you are using a user object you'll need to implement this:
+
+    annotator.addPlugin('Permissions', {
+      user: {id: 6, name:'Alice'},
+      userString: function (user) {
+        return user.name;
+      }
+    });
+    // When called.
+    userString({id: 6, name:'Alice'}) // => Returns 'Alice'
+
+#### userAuthorize(user, token)
+
+This is another callback that allows you to implement your own authorization logic. It receives a user property and a permissions token. Your function will check to see if the user can perform an action based on the token.
+
+The default implementation assumes that the user is a simple string and the tokens used are also strings so simply checks that one equals the other.
+
+    // This is the default implementation as an example.
+    annotator.addPlugin('Permissions', {
+      user: 'Alice',
+      userAuthorize: function (user, token) {
+        return user === token;
+      }
+    });
+    // When called.
+    userAuthorize('Alice', 'Alice') // => Returns true
+    userAuthorize('Alice', 'Bob')   // => Returns false
+
+A more complex example might involve you wanting to have a groups property on your user object. If the user is a member of the 'Admin' group they can perform any action on the annotation. This might be implemented like so:
+
+    // This is the default implementation as an example.
+    annotator.addPlugin('Permissions', {
+      user: {
+        id: 6,
+        name:'Alice',
+        group: 'user'
+      },
+      // Either Alice or the group admin can perform actions on these annotations.
+      permissions: {
+        'read':   [6, 'group:Admin'],
+        'update': [6, 'group:Admin'],
+        'delete': [6, 'group:Admin'],
+        'admin':  [6, 'group:Admin']
+      }, 
+      userAuthorize: function (user, token) {
+        // If the token is our admin token and the user
+        // is in the admin group then authorise.
+        if (token === 'group:Admin' && user.group === 'Admin') {
+          return true;
+        }
+
+        // If it's not an admin token check the id.
+        return user.id === token;
+      }
+    });
+    // When called by a normal user.
+    userAuthorize({ id: 1, group: 'user' },  'group:Admin')  // => Returns false
+    
+    // When called by an admin.
+    userAuthorize({ id: 2, group: 'Admin' }, 'group:Admin')  // => Returns true
+    
+    // When called by the owner.
+    userAuthorize({ id: 6, group: 'user' },  6)              // => Returns true
 
