@@ -1,5 +1,7 @@
-### Navigation
+## Navigation
 
  - [[Home]]
- - Plugins
-   - [[Permissions|Permissions Plugin]]
+
+### Plugins
+
+ - [[Permissions|Permissions Plugin]]
