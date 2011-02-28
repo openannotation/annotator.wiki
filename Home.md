@@ -1,4 +1,4 @@
 ## Contents
 
- - [[Plugin: Permissions]]
+ - [[plugin-permissions]]
 
