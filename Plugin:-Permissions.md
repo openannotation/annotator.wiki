@@ -44,7 +44,13 @@ Now only our current user can edit the annotations but anyone can view them.
 
 The options object allows you to completely define the way permissions are handled for your site.
 
-#### user
+ - `user`: The current user (required).
+ - `permissions`: An object defining annotation permissions.
+ - `userId`: A callback that returns the user id.
+ - `userString`: A callback that returns the users name.
+ - `userAuthorize`: A callback that allows custom authorisation.
+
+#### user (required)
 
 This value sets the current user and will be attached to all newly created annotations. It can be as simple as a username string or if your users objects are more complex an object literal.
 
