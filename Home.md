@@ -1,1 +1,4 @@
-Welcome to the annotator wiki!
+## Contents
+
+ - [[Plugin: Permissions]]
+
