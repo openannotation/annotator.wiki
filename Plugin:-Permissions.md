@@ -2,11 +2,13 @@ This plugin handles setting the user and permissions properties on annotations a
 
 ## Interface Overview
 
-### Viewer
+The following elements are added to the Annotator interface by this plugin.
+
+#### Viewer
 
 The plugin adds a section to a viewed annotation displaying the name of the user who created it. It also checks the annotation's permissions to see if the current user can **edit**/**delete** the current annotation and displays controls appropriately.
 
-### Editor
+#### Editor
 
 The plugin adds two fields with checkboxes to the annotation editor (these are only displayed if the current user has **admin** permissions on the annotation). One to allow anyone to view the annotation and one to allow anyone to edit the annotation.
 
@@ -14,10 +16,12 @@ The plugin adds two fields with checkboxes to the annotation editor (these are o
 
 Adding the permissions plugin to the annotator is very simple. Simply add the annotator to the page using the `.annotator()` jQuery plugin and retrieve the annotator object using `.data('annotator')`. We now add the plugin and pass an options object to set the current user.
 
-    var annotator = $('#content').annotator().data('annotator');
-    annotator.addPlugin('Permissions', {
-      user: 'Alice'
-    });
+```javascript
+var annotator = $('#content').annotator().data('annotator');
+annotator.addPlugin('Permissions', {
+  user: 'Alice'
+});
+```
 
 By default all annotations are publicly viewable/editable/deleteable. We can set our own permissions using the options object.
 
