@@ -1,7 +1,13 @@
 # Navigation
 
-- [[Home]]
+ - [[Home]]
+ - [[Getting Started|Usage]]
 
 ## Plugins
 
- - [[Permissions|Permissions Plugin]]
+- [[Tags|Tags Plugin]] 
+- [[Store|Store Plugin]]
+- [[Permissions|Permissions Plugin]]
+- [[Authentication|Auth Plugin]]
+- [[Unpupported|Unsupported Plugin]]
+- [[Markdown|Markdown Plugin]]
