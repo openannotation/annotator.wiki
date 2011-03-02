@@ -3,7 +3,7 @@ sidebar) is a table of contents.
 
 ## Contents
 
- - [[Permissions Plugin]]
+ - [[Permissions Plugin|Permissions]]
 
 ## Contributors
 
