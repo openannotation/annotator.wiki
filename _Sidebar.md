@@ -4,4 +4,4 @@
 
 ## Plugins
 
- - [[Permissions]]
+ - [[Permissions|Permissions Plugin]]
