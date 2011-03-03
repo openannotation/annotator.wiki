@@ -9,5 +9,5 @@
 - [[Store|Store Plugin]]
 - [[Permissions|Permissions Plugin]]
 - [[Authentication|Auth Plugin]]
-- [[Unpupported|Unsupported Plugin]]
+- [[Unsupported|Unsupported Plugin]]
 - [[Markdown|Markdown Plugin]]
