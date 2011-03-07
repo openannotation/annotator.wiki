@@ -86,17 +86,84 @@ such as event handling. To use this you simply need to extend the
 
 ```javascript
   // This is now a constructor and needs to be called with `new`.
-  Annotator.Plugin.MyPlugin = function (element, message) {
-    
+  Annotator.Plugin.MyPlugin = function (element, options) {
+
+    // Call the Annotator.Plugin constructor this sets up the .element and
+    // .options properties.
+    Annotator.Plugin.apply(this, arguments);
+
+    // Set up the rest of your plugin.
   };
-  Annotator.Plugin.MyPlugin.prototype = new Annotator.Plugin()
+
+  // Set the plugin prototype. This gives us all of the Annotator.Plugin methods.
+  Annotator.Plugin.MyPlugin.prototype = new Annotator.Plugin();
+
+  // Now add your own custom methods.
+  Annotator.Plugin.MyPlugin.prototype.pluginInit = function () {
+    // Do something here.
+  };
 ```
 
-## Annotator API
+If you're using jQuery you can make this process a lot neater.
 
-## Annotator Events
+```javascript
+Annotator.Plugin.MyPlugin = function (element, options) {
+  // Same as before.
+};
 
-## Annotator.Viewer API
+jQuery.extend(Annotator.Plugin.MyPlugin.prototype, new Annotator.Plugin(), {
+  events: {},
+  options: {
+    // Any default options.
+  }
+  pluginInit: function () {
+    
+  },
+  myCustomMethod: function () {
+    
+  }
+});
+```
 
-## Annotator.Editor API
+## Annotator.Plugin API
 
+The Annotator.Plugin provides the following methods and properties.
+
+### element
+
+This is the DOM element currently being annotated wrapped in a jQuery wrapper.
+
+### options
+
+This is the options object, you can set default options when you create the
+object and they will be overridden by those provided when the plugin is created.
+
+### events
+
+These can be either DOM events to be listened for within the `.element` or
+custom events defined by you. Custom events will not receive the `event`
+property that is passed to DOM event listeners. These are bound when the
+plugin is instantiated.
+
+### publish(name, parameters)
+
+Publish a custom event to all subscribers.
+
+ - `name`: The event name.
+ - `parameters`: An array of parameters to pass to the subscriber.
+
+### subscribe(name, callback)
+
+Subscribe to a custom event. This can be used to subscribe to your own events
+or those broadcast by the annotator and other plugins.
+
+- `name`: The event name.
+- `callback`: A callback to be fired when the event is published. The callback
+  will receive any arguments sent when the event is published.
+
+### unsubscribe(name, callback)
+
+Unsubscribe from an event.
+
+- `name`: The event name.
+- `callback`: The callback to be unsubscribed.
