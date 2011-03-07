@@ -80,6 +80,18 @@ Usage:
 
 ## Extending Annotator.Plugin
 
+All supported Annotator plugins use a base "class" that has some useful features
+such as event handling. To use this you simply need to extend the
+`Annotator.Plugin` function.
+
+```javascript
+  // This is now a constructor and needs to be called with `new`.
+  Annotator.Plugin.MyPlugin = function (element, message) {
+    
+  };
+  Annotator.Plugin.MyPlugin.prototype = new Annotator.Plugin()
+```
+
 ## Annotator API
 
 ## Annotator Events
