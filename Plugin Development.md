@@ -1,4 +1,3 @@
-
 ## Getting Started
 
 Building a plugin is very simple. Simply attach a function that creates your
@@ -27,7 +26,7 @@ any options. For example:
 ```javascript
   // Setup the annotator on the page.
   var content = $('#content').annotator();
-  
+
   // Add your plugin.
   content.annotator('addPlugin', 'HelloWorld' /*, any other options */);
 ```
@@ -72,7 +71,7 @@ Usage:
 ```javascript
   // Setup the annotator on the page.
   var content = $('#content').annotator();
-  
+
   // Add your plugin to the annotator and display the message "Hello World"
   // in the viewer.
   content.annotator('addPlugin', 'Message', 'Hello World');
@@ -117,10 +116,10 @@ jQuery.extend(Annotator.Plugin.MyPlugin.prototype, new Annotator.Plugin(), {
     // Any default options.
   }
   pluginInit: function () {
-    
+
   },
   myCustomMethod: function () {
-    
+
   }
 });
 ```
@@ -167,3 +166,54 @@ Unsubscribe from an event.
 
 - `name`: The event name.
 - `callback`: The callback to be unsubscribed.
+
+## Annotator Events
+
+The annotator fires the following events at key points in its operation. You can
+subscribe to them using the `.subscribe()` method. This can be called on either
+the `.annotator` object or if you're extending `Annotator.Plugin` the plugin
+instance itself. The events are as follows:
+
+- `beforeAnnotationCreated(annotation)`: called immediately before an annotation
+  is created. If you need to modify the annotation before it is saved use
+  this event.
+- `annotationCreated(annotation)`: called when the annotation is created use
+  this to store the annotations.
+- `beforeAnnotationUpdated(annotation)`: as above, but just before an existing
+  annotation is saved.
+- `annotationUpdated(annotation)`: as above, but for an existing annotation
+  which has just been edited.
+- `annotationDeleted(annotation)`: called when the user deletes an annotation.
+- `annotationEditorShown(editor, annotation)`: called when the annotation editor
+  is presented to the user.
+- `annotationEditorHidden(editor)`: called when the annotation editor is hidden,
+  both when submitted and when editing is cancelled.
+- `annotationEditorSubmit(editor, annotation)`: called when the annotation
+  editor is submitted.
+- `annotationViewerShown(viewer, annotations)`: called when the annotation
+  viewer is shown and provides the annotations being displayed.
+- `annotationViewerTextField(field, annotation)`: called when the text field
+  displaying the annotation comment in the viewer is created.
+
+### Example
+
+A plugin that logs annotation activity to the console.
+
+```javascript
+  Annotator.Plugin.StoreLogger = function (element) {
+    return {
+      pluginInit: function () {
+        this.annotator
+            .subscribe("annotationCreated", function (annotation) {
+              console.info("The annotation: %o has just been created!", annotation)
+            })
+            .subscribe("annotationUpdated", function (annotation) {
+              console.info("The annotation: %o has just been updated!", annotation)
+            })
+            .subscribe("annotationDeleted", function (annotation) {
+              console.info("The annotation: %o has just been deleted!", annotation)
+            });
+      }
+    }
+  };
+```
