@@ -3,7 +3,7 @@ below (and in the sidebar) is a table of contents.
 
 ## Contents
 
- - [[Getting Started|Usage]]
+ - [[Getting Started|Getting Started]]
 
 ### Plugins
 

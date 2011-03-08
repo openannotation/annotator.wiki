@@ -1,7 +1,7 @@
 # Navigation
 
  - [[Home]]
- - [[Getting Started|Usage]]
+ - [[Getting Started]]
 
 ## Plugins
 
