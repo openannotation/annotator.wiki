@@ -1,0 +1,67 @@
+## Downloading the Annotator
+
+To get the Annotator up and running on your website you'll need to download the
+source code. To do this visit the [download area][#download] and grab the
+latest version. Once unzipped you'll want the content of the _pkg/_ folder. This
+contains the annotator source code as well as the supported plugins.
+
+## Including the Annotator on your webpage
+
+Now we need to add the downloaded code to your webpage, to do this simply add
+them to the HTML before your other scripts but after jQuery.
+
+```html
+  <script src="javascript/jquery.js"></script>
+  <script src="javascript/annotator.min.js"></script>
+  <script src="javascript/my-javascript.js"></script>
+```
+
+Then simply include the annotator CSS in the `<head>` of your document.
+
+```html
+  <link rel="stylesheet" href="css/annotator.min.css"></script>
+```
+
+## Setting up the Annotator
+
+Setting up the annotator is a single line of code. Use jQuery to select the
+element that you would like to annotate eg. `<div id="content">...</div>` and
+call the `.annotator()` method on it:
+
+```javascript
+  jQuery(function ($) {
+    $('#content').annotator();
+  });
+```
+
+The Annotator will now be loaded in the `#content` element. Select some text
+to see it in action.
+
+## Adding plugins
+
+To add a plugin first make sure that you're loading the script into the page.
+Then call `.annotator('addPlugin', 'PluginName')` to load the plugin. Options
+can also be passed to the plugin as additional parameters after the plugin
+name.
+
+Here we add the tags plugin to the page:
+
+```javascript
+  jQuery(function ($) {
+    $('#content').annotator().annotator('addPlugin', 'Tags');
+  });
+```
+
+For more information on available plugins check the navigation to the right of
+this article. Or to create your own check the
+[[creating a plugin section|Plugin Development]].
+
+## Saving annotations
+
+In order to keep your annotations around longer than a single page view you'll
+need to set up a store on your server or use an external service like
+[annotateit.org][#annotateit]. For more information on storing annotations
+check out the [[Store Plugin]] on the wiki.
+
+[#download]: http://github.com/okfn/annotator/downloads
+[#annotateit]: http://annotateit.org
