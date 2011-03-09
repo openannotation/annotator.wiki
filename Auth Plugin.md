@@ -39,6 +39,7 @@ The following properties can be applied to the Auth token.
  - `accountId`: The consumer account id on the store.
  - `userId`: The user id for the authenticating user.
 
+
 Example:
 
 ```javascript
