@@ -1,5 +1,4 @@
-This is the [Annotator][#annotator] wiki. Currently it's a work in progress,
-below (and in the sidebar) is a table of contents.
+This is the [Annotator][#annotator] wiki.
 
 ## Contents
 
