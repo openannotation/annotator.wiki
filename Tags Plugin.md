@@ -17,11 +17,11 @@ space separated list of tags.
 ## Usage
 
 Adding the tags plugin to the annotator is very simple. Simply add the annotator
-to the page using the `.annotator()` jQuery plugin and retrieve the annotator
-object using `.data('annotator')`. Then add the `Tags` plugin.
+to the page using the `.annotator()` jQuery plugin. Then call the `.addPlugin()`
+method by calling `.annotator('addPlugin', 'Tags')`. 
 
 ```javascript
-var annotator = $('#content').annotator().data('annotator').addPlugin('Tags');
+  var content = $('#content').annotator().annotator('addPlugin', 'Tags');
 ```
 
 ### Options

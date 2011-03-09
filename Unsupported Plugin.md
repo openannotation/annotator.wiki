@@ -6,14 +6,12 @@ letting them know that the plugin has not loaded.
 ## Usage
 
 Adding the unsupported plugin to the annotator is very simple. Simply add the
-annotator to the page using the `.annotator()` jQuery plugin and retrieve
-the annotator object using `.data('annotator')`. Then add the `Unsupported`
-plugin.
+annotator to the page using the `.annotator()` jQuery plugin. Then call the
+`.addPlugin()` method eg. `.annotator('addPlugin', 'Unsupported')`.
 
 ```javascript
-  var annotator = $('#content').annotator().data('annotator');
-  
-  annotator.addPlugin('Unsupported');
+  var content = $('#content').annotator();
+  content.annotator('addPlugin', 'Unsupported');
 ```
 
 ### Options

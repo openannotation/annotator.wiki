@@ -23,9 +23,8 @@ the annotator object using `.data('annotator')`. Then add the `Markdown`
 plugin.
 
 ```javascript
-  var annotator = $('#content').annotator().data('annotator');
-  
-  annotator.addPlugin('Markdown');
+  var content = $('#content').annotator();
+  content.annotator('addPlugin', 'Markdown');
 ```
 
 ### Options
