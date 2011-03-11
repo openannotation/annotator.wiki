@@ -71,6 +71,8 @@ The following options are made available for customisation of the store.
    annotation on submission.
  - `loadFromSearch`: Search options for using the "search" action.
  - `urls`: Custom URL paths.
+ - `showViewPermissionsCheckbox`: If `true` will display the "anyone can view this annotation" checkbox.
+ - `showEditPermissionsCheckbox`: If `true` will display the "anyone can edit this annotation" checkbox.
 
 #### prefix
 
