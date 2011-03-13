@@ -11,3 +11,4 @@
 - [[Authentication|Auth Plugin]]
 - [[Unsupported|Unsupported Plugin]]
 - [[Markdown|Markdown Plugin]]
+- [[Filter Bar|Filter Plugin]]

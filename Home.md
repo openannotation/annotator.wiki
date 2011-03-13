@@ -12,6 +12,7 @@ This is the [Annotator][#annotator] wiki.
  - [[Auth Plugin]]
  - [[Unsupported Plugin]]
  - [[Markdown Plugin]]
+ - [[Filter Plugin]]
 
 ### Developers
 
