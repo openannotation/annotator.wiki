@@ -10,8 +10,10 @@ contains the annotator source code as well as the supported plugins.
 Now we need to add the downloaded code to your webpage, to do this simply add
 them to the HTML before your other scripts but after jQuery.
 
+NOTE: The annotator requires jQuery 1.5 or greater.
+
 ```html
-  <script src="javascript/jquery.js"></script>
+  <script src="javascript/jquery.1.5.1.js"></script>
   <script src="javascript/annotator.min.js"></script>
   <script src="javascript/my-javascript.js"></script>
 ```
