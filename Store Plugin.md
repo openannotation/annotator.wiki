@@ -43,9 +43,9 @@ object using `.data('annotator')`. Then add the `Tags` plugin.
 
 ```javascript
 var content = $('#content').annotator();
-    content.annotator('addPlugin', 'Tags', {
+    content.annotator('addPlugin', 'Store', {
       // The endpoint of the store on your server.
-      uri: '/store/endpoint',
+      prefix: '/store/endpoint',
 
       // Attach the uri of the current page to all annotations to allow search.
       annotationData: {
