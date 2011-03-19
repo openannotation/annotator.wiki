@@ -118,12 +118,17 @@ This is a callback that accepts a `user` parameter and returns the identifier. B
 annotator.addPlugin('Permissions', {
   user: {id: 6, name:'Alice'},
   userId: function (user) {
-    return user.id;
+    if (user && user.id) { 
+      return user.id;
+    }
+    return user;
   }
 });
 // When called.
 userId({id: 6, name:'Alice'}) // => Returns 6
 ```
+
+NOTE: This function should handle `null` being passed as a parameter. This is done when checking a globally editable annotation.
 
 #### userString(user)
 
@@ -133,7 +138,10 @@ This is a callback that accepts a `user` parameter and returns the human readabl
 annotator.addPlugin('Permissions', {
   user: {id: 6, name:'Alice'},
   userString: function (user) {
-    return user.name;
+    if (user && user.name) {
+      return user.name;
+    }
+    return user;
   }
 });
 // When called.
