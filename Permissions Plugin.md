@@ -49,8 +49,8 @@ The options object allows you to completely define the way permissions are handl
  - `userId`: A callback that returns the user id.
  - `userString`: A callback that returns the users name.
  - `userAuthorize`: A callback that allows custom authorisation.
- - `showViewPermissionsCheckbox`: If `true` displays the "Anyone can view…" checkbox.
- - `showEditPermissionsCheckbox`: If `true` displays the "Anyone can edit…" checkbox.
+ - `showViewPermissionsCheckbox`: If `false` hides the "Anyone can view…" checkbox.
+ - `showEditPermissionsCheckbox`: If `false` hides the "Anyone can edit…" checkbox.
 
 #### user (required)
 
