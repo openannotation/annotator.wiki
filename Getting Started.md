@@ -24,6 +24,22 @@ Then simply include the annotator CSS in the `<head>` of your document.
   <link rel="stylesheet" href="css/annotator.min.css"></script>
 ```
 
+Remember that you do not have to necessarily serve the annotator library from your site. In fact you can simply link to one of the minified versions of the Annotator JavaScript and the CSS files that we make available on our servers. The following snippet will include the full JavasScript code of Annotator version 1.0.0rc3. 
+ 
+```html
+  <script src="http://assets.annotateit.org/annotator/v1.0.0rc3/annotator.min.js"></script>
+```
+
+For each Annotator release, we make available the following assets:
+
+```html
+  http://assets.annotateit.org/annotator/{version}/annotator-full.min.js
+  http://assets.annotateit.org/annotator/{version}/annotator.min.js
+  http://assets.annotateit.org/annotator/{version}/annotator.min.css
+```
+
+Use `annotator-full.min.js` if you want to include both the core and the plugins. Use `annotator.min.js` instead if you need only the core.
+
 ## Setting up the Annotator
 
 Setting up the annotator is a single line of code. Use jQuery to select the
