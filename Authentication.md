@@ -1,8 +1,8 @@
 How do we authorise users' browsers to create annotations on a Consumer's behalf? There are three entities involved:
 
- 1. The Service Provider (e.g. annotations.okfn.org or something similar)
- 2. The Consumer (e.g. OpenShakespeare)
- 3. The User (and the User Agent)
+ 1. The Service Provider (e.g. http://annotateit.org/ or something similar) - where annotations are stored
+ 2. The Consumer (e.g. OpenShakespeare) - the website where annotations happen
+ 3. The User (and the User Agent) - the person/browser doing the annotations
 
 Initially, the Consumer must register with the Service Provider: "I would like you to store my users' annotations on my behalf".
 
