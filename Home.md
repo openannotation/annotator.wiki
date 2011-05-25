@@ -2,7 +2,12 @@ This is the [Annotator][#annotator] wiki.
 
 ## Contents
 
+For code itself best starting point is the README - see the source tab.
+
  - [[Getting Started|Getting Started]]
+ - [[Annotation Format]]
+ - [[Authentication]] - documentation of authentication system
+ - [[Backends]]
 
 ### Plugins
 
