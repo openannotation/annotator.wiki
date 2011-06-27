@@ -30,3 +30,7 @@ The best way to think of an annotation is in its json serialization. In that for
         "delete": []
       }
 ```
+
+### Other Formats
+
+ * http://www.openannotation.org/
