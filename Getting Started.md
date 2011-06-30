@@ -78,8 +78,8 @@ call to `.annotator("setupPlugins")`.
 This will setup the following:
 
  1. Include the [[Tags|Tags Plugin]], [[Filter|Filter Plugin]] &
-    [[Unsupported|Unsupported Plugin]].
- 2. If credentials for the [AnnotateIt store][[#annotateit]] are provided it
+    [[Unsupported|Unsupported Plugin]] plugins.
+ 2. If credentials for the [AnnotateIt store][#annotateit] are provided it
     will set up the [[Permissions|Permissions Plugin]] and [[Store|Store Plugin]]
     plugin.
  3. If the Showdown library has been included on the page the
