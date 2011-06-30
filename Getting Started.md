@@ -14,7 +14,7 @@ NOTE: The annotator requires jQuery 1.5 or greater.
 
 ```html
   <script src="javascript/jquery.1.5.1.js"></script>
-  <script src="javascript/annotator.min.js"></script>
+  <script src="javascript/annotator-full.min.js"></script>
   <script src="javascript/my-javascript.js"></script>
 ```
 
@@ -24,8 +24,8 @@ Then simply include the annotator CSS in the `<head>` of your document.
   <link rel="stylesheet" href="css/annotator.min.css"></script>
 ```
 
-Remember that you do not have to necessarily serve the annotator library from your site. In fact you can link directly to the minified JavaScript and CSS files that we make available on our servers. This snippet will include the full JavasScript code of Annotator version 1.0.0rc3. 
- 
+Remember that you do not have to necessarily serve the annotator library from your site. In fact you can link directly to the minified JavaScript and CSS files that we make available on our servers. This snippet will include the full JavasScript code of Annotator version 1.0.0rc3.
+
 ```html
   <script src="http://assets.annotateit.org/annotator/v1.0.0rc3/annotator.min.js"></script>
 ```
@@ -55,7 +55,55 @@ call the `.annotator()` method on it:
 The Annotator will now be loaded in the `#content` element. Select some text
 to see it in action.
 
-## Adding plugins
+## Setting up the default plugins
+
+We include a special setup function in the `annotator-full.min.js` file that
+installs all the default plugins for you automatically. To run it just add a
+call to `.annotator("setupPlugins")`.
+
+```javascript
+  jQuery(function ($) {
+    $('#content').annotator().annotator('setupPlugins');
+
+    // Include AnnotateIt credentials to load the store plugin.
+    $('#content').annotator().annotator('setupPlugins', {
+      userId:    'bill',
+      userName:  'Bill',
+      accountId: 'some-long-acccount-id',
+      authToken: 'an-even-longer-auth-token'
+    });
+  });
+```
+
+This will setup the following:
+
+ 1. Include the [[Tags|Tags Plugin]], [[Filter|Filter Plugin]] &
+    [[Unsupported|Unsupported Plugin]].
+ 2. If credentials for the [AnnotateIt store][[#annotateit]] are provided it
+    will set up the [[Permissions|Permissions Plugin]] and [[Store|Store Plugin]]
+    plugin.
+ 3. If the Showdown library has been included on the page the
+    [[Markdown|Markdown Plugin]] will also be loaded.
+
+You can further customise the plugins by providing an object containing options
+for individual plugins. Or to disable a plugin set it's attribute to `false`.
+
+```javascript
+  jQuery(function ($) {
+    $('#content').annotator().annotator('setupPlugins');
+
+    // Include AnnotateIt credentials to load the store plugin.
+    $('#content').annotator().annotator('setupPlugins', {}, {
+      Tags: false, // Disable the tags plugin.
+      Filter: {
+        addAnnotationFilter: false, // Turn off default annotation filter.
+        filters: [{label: 'Quote', property: 'quote'}] // Add a quote filter.
+      }
+    });
+  });
+```
+
+## Adding more plugins
 
 To add a plugin first make sure that you're loading the script into the page.
 Then call `.annotator('addPlugin', 'PluginName')` to load the plugin. Options
