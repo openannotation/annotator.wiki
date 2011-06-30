@@ -92,7 +92,7 @@ for individual plugins. Or to disable a plugin set it's attribute to `false`.
   jQuery(function ($) {
     $('#content').annotator().annotator('setupPlugins');
 
-    // Include AnnotateIt credentials to load the store plugin.
+    // Customise the default plugin options with the third argument.
     $('#content').annotator().annotator('setupPlugins', {}, {
       Tags: false, // Disable the tags plugin.
       Filter: {
