@@ -15,13 +15,13 @@ Gradually being transferred to [this spreadsheet](https://docs.google.com/spread
 4. <strike>List recent annotations (by document and overall) [DONE]</strike> [T]
 5. pretty print (with annotations) [T]
 6. Threaded annotations (discussion thread) - H [Put on hold -> L] [T]
-6. Rate annotations (or just "like"/vote up/down) - L [moved into toolbar - No 8 Github] [T]
-7. <strike>Tag annotations</strike> [T]
-8a. <strike>Display annotations by tag</strike> [T]
-8b. <strike>limit displayed annotations by user</strike> [T]
-9. <strike>search annotations</strike> [T]
-10. <strike>Access to annotation data - this would let us build the dashboard as a separate module - H (for P2PU)</strike> [T]
-11. <strike>Provide installation instructions / package - this doesn't need to be a one-click installer, but a set of instructions on how to set up a self-hosted platform. [Documentation - H]</strike> [T]
+6. Rate annotations (or just "like"/vote up/down) - L [moved into toolbar - No 8 Github]
+7. <strike>Tag annotations</strike>
+8. <strike>Display annotations by tag</strike>
+8. <strike>limit displayed annotations by user</strike>
+9. <strike>search annotations</strike>
+10. <strike>Access to annotation data - this would let us build the dashboard as a separate module - H (for P2PU)</strike>
+11. <strike>Provide installation instructions / package - this doesn't need to be a one-click installer, but a set of instructions on how to set up a self-hosted platform. [Documentation - H]</strike>
 12. A "embed annotation" widget? I don't know if this is possible - but would be fantastic if a user with the right permissions could drop this into a blog post to turn the post into an annotatable document without having to worry about server. Rather than bringing their documents to us (or to commentit) - the widget would bring annotator to them.
 
 ## Bigger features
