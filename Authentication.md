@@ -84,6 +84,67 @@ NB: this does not need to be globally unique, but must be locally unique to each
 
 8. If step 6 fails, the request should return an HTTP 401 status code.
 
+## Setting up User Identification
+
+Here is how we configure for standard situation where service provider and consumer are different.
+
+* account_id: account of consumer on **service provider** (e.g. annotateit.org)
+* userid: user id of user on the **consumer**
+
+<pre>
+jQuery(function ($) {
+  var elem = $('#text-to-annotate');
+  var account_id = '39fc339cf058bd22176771b3e3036609';
+  var userid = 'user-id-on-your-site';
+  // user name if different from userid (could be ip address if no real user)
+  var username = 'user-name';
+  var options = {};
+  options.permissions = {};
+  options.permissions.user = {
+    // you may wish 
+    'name': user
+  };
+  if(userid) {
+    elem.data('annotator:headers', {'x-annotator-user-id': userid});
+    // set user
+    options.permissions.user.id = userid;
+    // configure permissions (only owner can edit, everyone can read)
+    options.permissions.permissions = {
+      'read': [],
+      'update': [userid],
+      'delete': [userid],
+      'admin': [userid]
+    }
+  }
+  var annotator = elem.annotator().data('annotator');
+  annotator.addPlugin('Store', {
+      prefix: annotator_store,
+      annotationData: {
+        'uri': 'http://openshakespeare.org/work/hamlet',
+        // set account id
+        'account_id': account_id
+      },
+      loadFromSearch: {
+        'uri': 'http://openshakespeare.org/work/hamlet',
+        limit: -1
+      }
+    });
+  // when loading annotations from backend determine how to get the user id
+  options.permissions.userId = function(user) {
+    if (user) {
+      return user.id;
+    }
+  };
+  // ditto for human readable string for user
+  options.permissions.userString = function(user) {
+    if (user) {
+      return user.name;
+    }
+  };
+  annotator.addPlugin('Permissions', options.permissions);
+})
+</pre>
+
 ## Colophon
 
 Copied from original at:
