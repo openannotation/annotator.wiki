@@ -8,10 +8,11 @@ For code itself best starting point is the README - see the source tab.
  - [[Annotation Format]]
  - [[Authentication]] - documentation of authentication system
  - [[Storage]] - storage of annotations and available backends
+ - [[I18N]] - internationalisation and localisation
 
 ### Plugins
 
- - [[Tags Plugin]] 
+ - [[Tags Plugin]]
  - [[Store Plugin]]
  - [[Permissions Plugin]]
  - [[Auth Plugin]]
@@ -26,7 +27,7 @@ For code itself best starting point is the README - see the source tab.
 
 ## Contributors
 
-If you'd like to contribute to the wiki you can do so using the GitHub interface 
+If you'd like to contribute to the wiki you can do so using the GitHub interface
 or a better way is to check out the Wiki and modify it using a text editor.
 There's some basic instructions in the [Gollum readme][#gollum-readme].
 
