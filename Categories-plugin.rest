@@ -1,3 +1,5 @@
+Categories Plugin
+=================
 There is no complete documentation yet for this plugin. 
 
 Usage:
