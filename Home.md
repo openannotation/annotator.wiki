@@ -19,6 +19,7 @@ For code itself best starting point is the README - see the source tab.
  - [[Unsupported Plugin]]
  - [[Markdown Plugin]]
  - [[Filter Plugin]]
+ - [[Categories Plugin]]
 
 ### Developers
 
