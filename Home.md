@@ -5,6 +5,7 @@ This is the [Annotator][#annotator] wiki.
 For code itself best starting point is the README - see the source tab.
 
  - [[Getting Started|Getting Started]] - Quickstart for Using the Annotator Library
+  - Using Wordpress? There is already a [Annotator Wordpress plugin](http://wordpress.org/extend/plugins/annotator-for-wordpress/) which will install and integrate the Annotator with your Wordpress site ([plugin source code](https://github.com/okfn/annotator-wordpress)).
  - [[Annotation Format]]
  - [[Authentication]] - documentation of authentication system
  - [[Storage]] - storage of annotations and available backends
