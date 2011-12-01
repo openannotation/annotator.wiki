@@ -1,34 +1,13 @@
-## Downloading the Annotator
+## The Annotator libraries
 
-To get the Annotator up and running on your website you'll need to download the
-source code. To do this visit the [download area][#download] and grab the
-latest version. Once unzipped you'll want the content of the _pkg/_ folder. This
-contains the annotator source code as well as the supported plugins.
+To get the Annotator up and running on your website you'll need to:
 
-## Including the Annotator on your webpage
+* Either: Link to a hosted version.
+* Or: deploy the annotator locally.
 
-Now we need to add the downloaded code to your webpage, to do this simply add
-them to the HTML before your other scripts but after jQuery.
+NB: if you are using Wordpress there is already a [Annotator Wordpress plugin](http://wordpress.org/extend/plugins/annotator-for-wordpress/) which will take care of installing and integrating Annotator for you. ([wordpress plugin source code](https://github.com/okfn/annotator-wordpress)).
 
-NOTE: The annotator requires jQuery 1.5 or greater.
-
-```html
-  <script src="javascript/jquery.1.5.1.js"></script>
-  <script src="javascript/annotator-full.min.js"></script>
-  <script src="javascript/my-javascript.js"></script>
-```
-
-Then simply include the annotator CSS in the `<head>` of your document.
-
-```html
-  <link rel="stylesheet" href="css/annotator.min.css"></script>
-```
-
-Remember that you do not have to necessarily serve the annotator library from your site. In fact you can link directly to the minified JavaScript and CSS files that we make available on our servers. This snippet will include the full JavasScript code of Annotator version 1.0.0rc4.
-
-```html
-  <script src="http://assets.annotateit.org/annotator/v1.0.0rc4/annotator.min.js"></script>
-```
+### Hosted Annotator Library
 
 For each Annotator release, we make available the following assets:
 
@@ -39,6 +18,34 @@ For each Annotator release, we make available the following assets:
 ```
 
 Use `annotator-full.min.js` if you want to include both the core and the plugins. Use `annotator.min.js` instead if you need only the core.
+
+### Deploy the Annotator Locally
+
+To do this visit the [download area][#download] and grab the latest version. Once unzipped you'll want the content of the _pkg/_ folder. This contains the annotator source code as well as the supported plugins.
+
+## Including the Annotator on your webpage
+
+You need to link the annotator javascript and css into your webpage. You will also need to include jQuery.
+
+NOTE: The annotator requires jQuery 1.5 or greater.
+
+```html
+  <script src="/path/to/jquery.1.5.1.js"></script>
+  <script src="/path/to/annotator-full.min.js"></script>
+  <script src="/path/to/my-javascript.js"></script>
+```
+
+Then simply include the annotator CSS in the `<head>` of your document.
+
+```html
+  <link rel="stylesheet" href="/path/to/annotator.min.css"></script>
+```
+
+Remember that you do not have to necessarily serve the annotator library from your site. In fact you can link directly to the minified JavaScript and CSS files that we make available on our servers. For example here's the javascript for including the full JavasScript code of Annotator version 1.0.0rc4.
+
+```html
+  <script src="http://assets.annotateit.org/annotator/v1.0.0rc4/annotator.min.js"></script>
+```
 
 ## Setting up the Annotator
 
