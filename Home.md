@@ -26,6 +26,7 @@ For code itself best starting point is the README - see the source tab.
 
  - [[Creating a plugin|Plugin Development]]
  - [[Working on the Annotator|Development]]
+ - [[Overview of Architecture|Architecture]]
 
 ## Contributors
 
@@ -33,5 +34,5 @@ If you'd like to contribute to the wiki you can do so using the GitHub interface
 or a better way is to check out the Wiki and modify it using a text editor.
 There's some basic instructions in the [Gollum readme][#gollum-readme].
 
-[#annotator]:     http://annotateit.org
+[#annotator]:     http://okfn.github.com/annotator/
 [#gollum-readme]: http://github.com/github/gollum/blob/master/README.md
