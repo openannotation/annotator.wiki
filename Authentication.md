@@ -70,7 +70,7 @@ For reference, here's a Python implementation of a token generator, suitable for
 
 <script src="https://gist.github.com/1718507.js?file=annotator_auth.py"></script>
 
-Now all you need to do is expose an endpoint in your web application that returns a JSON copy of the token dict to logged-in users (say, 'http://example.com/api/token'), and you can set up the Annotator like so:
+Now all you need to do is expose an endpoint in your web application that returns a JSON copy of the token dict to logged-in users (say, http://example.com/api/token), and you can set up the Annotator like so:
 
 ```javascript
 $(body).annotator()
