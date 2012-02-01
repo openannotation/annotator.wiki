@@ -149,5 +149,5 @@ jQuery(function ($) {
 
 Copied from original at:
 
- * http://lists.okfn.org/pipermail/okfn-help/2010-December/000980.html
+ * http://lists.okfn.org/pipermail/okfn-help/2010-December/000977.html
  * http://dl.dropbox.com/u/171123/annotator-auth-notes.html
