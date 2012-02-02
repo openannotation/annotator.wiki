@@ -68,7 +68,41 @@ The `authToken` itself is computed as `sha256(consumerSecret + userId + authToke
 
 For reference, here's a Python implementation of a token generator, suitable for dropping straight into your [Flask](http://flask.pocoo.org) or [Django](https://www.djangoproject.com/) project:
 
-<script src="https://gist.github.com/1718507.js?file=annotator_auth.py"></script>
+```python
+import datetime
+import hashlib
+
+# Replace these with your details
+CONSUMER_KEY = 'yourconsumerkey'
+CONSUMER_SECRET = 'yourconsumersecret'
+
+# Only change this if you're sure you know what you're doing
+CONSUMER_TTL = 86400
+
+ZERO = datetime.timedelta(0)
+class Utc(datetime.tzinfo):
+    def utcoffset(self, dt):
+        return ZERO
+
+    def tzname(self, dt):
+        return "UTC"
+
+    def dst(self, dt):
+        return ZERO
+UTC = Utc()
+
+def generate_token(user_id):
+    issue_time = datetime.datetime.now(UTC).isoformat()
+    token = hashlib.sha256(CONSUMER_SECRET + user_id + issue_time).hexdigest()
+
+    return dict(
+        consumerKey=CONSUMER_KEY,
+        authToken=token,
+        authTokenIssueTime=issue_time,
+        authTokenTTL=CONSUMER_TTL,
+        userId=user_id
+    )
+```
 
 Now all you need to do is expose an endpoint in your web application that returns a JSON copy of the token dict to logged-in users (say, http://example.com/api/token), and you can set up the Annotator like so:
 
