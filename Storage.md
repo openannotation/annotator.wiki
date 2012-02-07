@@ -10,7 +10,7 @@ You don't have to implement this API but if you do it will mean the Annotator ca
 
 # The Storage API
 
-See README here: https://github.com/okfn/annotator-store
+Yeah, so this needs documenting...
 
 # Storage Implementations
 
