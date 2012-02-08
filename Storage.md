@@ -11,7 +11,7 @@ The storage API is defined in terms of a `prefix` and a number of endpoints. It 
 
 [4]: http://en.wikipedia.org/wiki/Representational_state_transfer
 
-General rules are common to most REST APIs. If a resource cannot be found, return `404 NOT FOUND`. If an action is not permitted for the current user, return `401 NOT AUTHORIZED`, otherwise return `200 OK`. Send JSON text with the header `Content-Type: application/json`.
+General rules are those common to most REST APIs. If a resource cannot be found, return `404 NOT FOUND`. If an action is not permitted for the current user, return `401 NOT AUTHORIZED`, otherwise return `200 OK`. Send JSON text with the header `Content-Type: application/json`.
 
 Below you can find details of the six core endpoints, **root**, **index**, **create**, **read**, **update**, **delete**, as well as an optional **search** API.
 
