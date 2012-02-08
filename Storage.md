@@ -1,4 +1,3 @@
-
 Some kind of storage is needed to save your annotations after you leave a web page. 
 
 To do this you can use the [[Store plugin]] and some kind of storage system with a web API. This page describes the API expected by the Store plugin, and implemented by the [reference backend][2]. It is this backend that runs the [AnnotateIt][3] web service.
@@ -159,6 +158,7 @@ $ curl http://example.com/api/search?text=annotation
     ...
   ]
 }
+```
 
 # Storage Implementations
 
