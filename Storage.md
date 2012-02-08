@@ -155,4 +155,4 @@ $ curl http://example.com/api/search?text=annotation
 
 # Storage Implementations
 
- * Reference backend, a Python Flask app: https://github.com/okfn/annotator-store (in particular, see [store.py][https://github.com/okfn/annotator-store/blob/master/annotator/store.py], although be aware that this file also deals with authentication and authorization, making the code a good deal more complex than would be required to implement what is described above).
+ * Reference backend, a Python Flask app: https://github.com/okfn/annotator-store (in particular, see [store.py](https://github.com/okfn/annotator-store/blob/master/annotator/store.py), although be aware that this file also deals with authentication and authorization, making the code a good deal more complex than would be required to implement what is described above).
