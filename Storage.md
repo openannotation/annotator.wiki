@@ -13,14 +13,7 @@ The storage API is defined in terms of a `prefix` and a number of endpoints. It 
 
 General rules are common to most REST APIs. If a resource cannot be found, return `404 NOT FOUND`. If an action is not permitted for the current user, return `401 NOT AUTHORIZED`, otherwise return `200 OK`. Send JSON text with the header `Content-Type: application/json`.
 
-Below you can find details of the six core endpoints:
-
-1. root
-2. index
-3. create
-4. read
-5. update
-6. delete
+Below you can find details of the six core endpoints, **root**, **index**, **create**, **read**, **update**, **delete**, as well as an optional **search** API.
 
 ## root
 
@@ -162,4 +155,4 @@ $ curl http://example.com/api/search?text=annotation
 
 # Storage Implementations
 
- * Reference backend, a Python Flask app: https://github.com/okfn/annotator-store
+ * Reference backend, a Python Flask app: https://github.com/okfn/annotator-store (in particular, see [store.py][https://github.com/okfn/annotator-store/blob/master/annotator/store.py], although be aware that this file also deals with authentication and authorization, making the code a good deal more complex than would be required to implement what is described above).
