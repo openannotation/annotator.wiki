@@ -2,10 +2,8 @@ This is the [Annotator][#annotator] wiki.
 
 ## Contents
 
-For code itself best starting point is the README - see the source tab.
-
- - [[Getting Started]] - Quickstart for Using the Annotator Library
- - [[Annotation Format]]
+ - [[Getting Started]] - using the Annotator
+ - [[Annotation Format]] - overview of the serialization of annotations
  - [[Authentication]] - documentation of authentication system
  - [[Storage]] - storage of annotations and available backends
  - [[I18N]] - internationalisation and localisation
