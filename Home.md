@@ -4,25 +4,30 @@ This is the [Annotator][#annotator] wiki.
 
 For code itself best starting point is the README - see the source tab.
 
- - [[Getting Started|Getting Started]] - Quickstart for Using the Annotator Library
-  - Using Wordpress? There is already a [Annotator Wordpress plugin](http://wordpress.org/extend/plugins/annotator-for-wordpress/) which will install and integrate the Annotator with your Wordpress site ([plugin source code](https://github.com/okfn/annotator-wordpress)).
+ - [[Getting Started]] - Quickstart for Using the Annotator Library
  - [[Annotation Format]]
  - [[Authentication]] - documentation of authentication system
  - [[Storage]] - storage of annotations and available backends
  - [[I18N]] - internationalisation and localisation
 
-### Plugins
+### Plugins (shipped with Annotator)
 
- - [[Tags Plugin]]
- - [[Store Plugin]]
- - [[Permissions Plugin]]
- - [[Auth Plugin]]
- - [[Unsupported Plugin]]
- - [[Markdown Plugin]]
- - [[Filter Plugin]]
- - [[Categories Plugin]]
+ - [[Store Plugin]] - support for saving and loading annotations from a remote web store
+ - [[Permissions Plugin]] - support for controlling who can view/edit annotations
+ - [[Auth Plugin]] - support for the Annotator Store [[authentication system|Authentication]]
+ - [[Tags Plugin]] - tag annotations
+ - [[Unsupported Plugin]] - show a notification if the browser doesn't support Annotator
+ - [[Markdown Plugin]] - parse annotation text as [Markdown](http://daringfireball.net/projects/markdown)
+ - [[Filter Plugin]] - show a filter bar to selectively display annotations
+ - [[Categories Plugin]] - display different categories of annotation differently
 
-### Developers
+### Plugins (3rd party)
+
+ - [Touch Plugin](https://github.com/aron/annotator.touch.js) - support for touch devices (iOS, Android, etc.)
+ - [Offline Plugin](https://github.com/aron/annotator.offline.js) - support for working on documents while offline, using your browser's [`localStorage`](http://dev.w3.org/html5/webstorage/)
+ - [Annotator Wordpress plugin](http://wordpress.org/extend/plugins/annotator-for-wordpress/) - installs and integrates the Annotator with your Wordpress site ([plugin source code](https://github.com/okfn/annotator-wordpress))
+
+## Developers
 
  - [[Creating a plugin|Plugin Development]]
  - [[Working on the Annotator|Development]]
