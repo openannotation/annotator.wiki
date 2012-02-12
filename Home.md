@@ -1,4 +1,4 @@
-This is the [Annotator][#annotator] wiki.
+This is the [Annotator][#annotator] wiki. While Annotator has extensive inline documentation, the wiki is your best starting point for simple use of the Annotator, and is the canonical resource for information not provided in the [README](https://github.com/okfn/annotator#readme) or code.
 
 ## Contents
 
