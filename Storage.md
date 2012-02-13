@@ -15,7 +15,7 @@ General rules are those common to most REST APIs. If a resource cannot be found,
 
 Below you can find details of the six core endpoints, **root**, **index**, **create**, **read**, **update**, **delete**, as well as an optional **search** API.
 
-<h3 style='color: #c00'>WARNING:</h3> The spec below requires you return `303 SEE OTHER` from the **create** and **update** endpoints. Ideally this *is* what you'd do, but unfortunately most modern browsers (Firefox and Webkit) still make a hash of CORS requests when they include redirects. A simple workaround for the time being is to return `200 OK` and the JSON annotation that *would* be returned by the **read** endpoint in the body of the **create** and **update** responses.
+<h3 style='color: #c00'>WARNING:</h3> The spec below requires you return `303 SEE OTHER` from the **create** and **update** endpoints. Ideally this *is* what you'd do, but unfortunately most modern browsers (Firefox and Webkit) still make a hash of CORS requests when they include redirects. A simple workaround for the time being is to return `200 OK` and the JSON annotation that *would* be returned by the **read** endpoint in the body of the **create** and **update** responses. See bugs in [Chromium](http://code.google.com/p/chromium/issues/detail?id=70257) and [Webkit](https://bugs.webkit.org/show_bug.cgi?id=57600).
 
 ## root
 
