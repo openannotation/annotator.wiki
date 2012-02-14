@@ -17,13 +17,13 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [[Unsupported Plugin]] - show a notification if the browser doesn't support Annotator
  - [[Markdown Plugin]] - parse annotation text as [Markdown](http://daringfireball.net/projects/markdown)
  - [[Filter Plugin]] - show a filter bar to selectively display annotations
- - [[Categories Plugin]] - display different categories of annotation differently
 
 ### Plugins (3rd party)
 
  - [Touch Plugin](https://github.com/aron/annotator.touch.js) - support for touch devices (iOS, Android, etc.)
  - [Offline Plugin](https://github.com/aron/annotator.offline.js) - support for working on documents while offline, using your browser's [`localStorage`](http://dev.w3.org/html5/webstorage/)
  - [Annotator Wordpress plugin](http://wordpress.org/extend/plugins/annotator-for-wordpress/) - installs and integrates the Annotator with your Wordpress site ([plugin source code](https://github.com/okfn/annotator-wordpress))
+ - [[Categories Plugin]] - assign pre-defined categories to annotation and highlight each with different colors
 
 ## Developers
 
