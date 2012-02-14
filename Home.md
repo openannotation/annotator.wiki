@@ -25,14 +25,13 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [Annotator Wordpress plugin](http://wordpress.org/extend/plugins/annotator-for-wordpress/) - installs and integrates the Annotator with your Wordpress site. ([plugin source code](https://github.com/okfn/annotator-wordpress))
  - [Categories Plugin] (https://github.com/ezietsman/annotator ) - assign pre-defined categories to annotation and highlight each with different colors. (There is a pull request pending that is not yet fully integrated (waiting for tests)). This does not work with HEAD for now and requires a full check out of the fork (based on a slightly older  fork). [plugin source code](https://github.com/ezietsman/annotator/blob/master/src/plugin/categories.coffee)
  - [Roundup Plugin] (https://github.com/ezietsman/annotator ) - provide some integration with the Roundup ticket tracker . [plugin source code](https://github.com/ezietsman/annotator/blob/master/src/plugin/roundup.coffee)
- - [Margin Viewer]((https://github.com/habeanf/annotator/blob/master/src/plugin/marginviewer.coffee) - to display annotations in the margins
+ - [Margin Viewer Plugin](https://github.com/habeanf/annotator/blob/master/src/plugin/marginviewer.coffee) - to display annotations in the margins
 
 ### Backend stores
 
- - [Annotateit](https://github.com/okfn/annotatorstore) - OKFN store running [annoteit.org](http://annotateit.org/) based on Python, Flask and CouchDB. [New version in progress](https://github.com/okfn/annotator-store/tree/feature/es+sql) based Flask with ElasticSearch and SQL support.
- - [annotator-store-flash](https://github.com/nickstenning/annotator-store-flask/) - store based on Python, Flask and Elixir/SQLite.
+ - [annotator-store](https://github.com/okfn/annotator-store) - the OKFN's reference implementation of the Annotator Store, used to run [AnnotateIt](http://annotateit.org)
  - [roundup fork](https://github.com/ezietsman/annotator-store/) - provide some integration with the Roundup ticket tracker
- - [django-mongo-annotator](https://gitorious.org/django-mongo-annotator/) - store based on Python, Django and MongoDB, AGPL-licensed. 
+ - [django-mongo-annotator](https://gitorious.org/django-mongo-annotator/) - store based on Python, Django and MongoDB.
 
 ## Developers
 
