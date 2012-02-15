@@ -27,3 +27,8 @@ method by calling `.annotator('addPlugin', 'Tags')`.
 ### Options
 
 _There are no options available for this plugin_
+
+### Adding autocompletion of tags
+
+See #92 for an example using jQueryUI autocomplete.
+
