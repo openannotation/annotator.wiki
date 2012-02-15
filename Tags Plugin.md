@@ -30,5 +30,4 @@ _There are no options available for this plugin_
 
 ### Adding autocompletion of tags
 
-See [this example](https://github.com/okfn/annotator/issues/92) using jQueryUI autocomplete.
-
+See [this example](https://github.com/okfn/annotator/issues/92#issuecomment-3985124) using jQueryUI autocomplete.
