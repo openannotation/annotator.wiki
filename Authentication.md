@@ -1,7 +1,3 @@
-## HEALTH WARNING
-
-**NB**: the specification described below isn't yet rolled out on [AnnotateIt](http://annotateit.org) as of February 1, 2012. We're working on it!
-
 ## What's the authentication system for?
 
 The simplest way to explain the role of the authentication system is by example. Consider the following:
