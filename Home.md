@@ -26,6 +26,7 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [Categories Plugin] (https://github.com/ezietsman/annotator ) - assign pre-defined categories to annotation and highlight each with different colors. (There is a pull request pending that is not yet fully integrated (waiting for tests)). This does not work with HEAD for now and requires a full check out of the fork (based on a slightly older  fork). [plugin source code](https://github.com/ezietsman/annotator/blob/master/src/plugin/categories.coffee)
  - [Roundup Plugin] (https://github.com/ezietsman/annotator ) - provide some integration with the Roundup ticket tracker . [plugin source code](https://github.com/ezietsman/annotator/blob/master/src/plugin/roundup.coffee)
  - [Margin Viewer Plugin](https://github.com/habeanf/annotator/blob/master/src/plugin/marginviewer.coffee) - to display annotations in the margins
+ - [Heatmap Plugin](https://github.com/tilgovi/annotator/blob/heatmap/src/plugin/heatmap.coffee) - some heatmap related plugin 
 
 ### Backend stores
 
