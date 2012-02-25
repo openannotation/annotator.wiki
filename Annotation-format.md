@@ -1,4 +1,4 @@
-The best way to think of an annotation is in its json serialization. In that form a standard annotation looks like:
+An annotation is a JSON document that contains a number of fields describing the position and content of an annotation within a specified document:
 
 ```json
     {
