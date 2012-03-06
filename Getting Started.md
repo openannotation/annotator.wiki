@@ -1,11 +1,8 @@
 ## The Annotator libraries
 
-To get the Annotator up and running on your website you'll need to:
+To get the Annotator up and running on your website you'll need to either link to a hosted version or deploy the Annotator source files yourself. Details of both are provided below.
 
-* Either: Link to a hosted version.
-* Or: deploy the annotator locally.
-
-NB: if you are using Wordpress there is already a [Annotator Wordpress plugin](http://wordpress.org/extend/plugins/annotator-for-wordpress/) which will take care of installing and integrating Annotator for you.
+NB: if you are using Wordpress there is also a [Annotator Wordpress plugin](http://wordpress.org/extend/plugins/annotator-for-wordpress/) which will take care of installing and integrating Annotator for you.
 
 ### Hosted Annotator Library
 
@@ -18,7 +15,7 @@ http://assets.annotateit.org/annotator/{version}/annotator.{pluginname}.min.js
 http://assets.annotateit.org/annotator/{version}/annotator.min.css
 ```
 
-Use `annotator-full.min.js` if you want to include both the core and the plugins. Use `annotator.min.js` instead if you need only the core. You can add individual plugins by including the relevant `annotator.{pluginname}.min.js` files.
+Use `annotator-full.min.js` if you want to include both the core and all plugins in a single file. Use `annotator.min.js` if you need only the core. You can add individual plugins by including the relevant `annotator.{pluginname}.min.js` files.
 
 For example, a full version of the Annotator can be loaded with the following code:
 
@@ -29,13 +26,13 @@ For example, a full version of the Annotator can be loaded with the following co
 
 ### Deploy the Annotator Locally
 
-To do this visit the [download area][#download] and grab the latest version. This contains the annotator source code as well as the plugins developed as part of the Annotator project.
+To do this visit the [download area][#download] and grab the latest version. This contains the Annotator source code as well as the plugins developed as part of the Annotator project.
 
-### Including the Annotator on your webpage
+### Including Annotator on your webpage
 
-You need to link the annotator Javascript and CSS into the page. You will also need to include jQuery >= 1.6.
+You need to link the Annotator Javascript and CSS into the page. You will also need to include jQuery >= 1.6.
 
-NOTE: The annotator requires jQuery 1.6 or greater.
+NOTE: Annotator requires jQuery 1.6 or greater.
 
 ```html
 <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.7/jquery.min.js"></script>
@@ -43,9 +40,9 @@ NOTE: The annotator requires jQuery 1.6 or greater.
 <link rel="stylesheet" href="http://assets.annotateit.org/annotator/v1.1.0/annotator.min.css">
 ```
 
-## Setting up the Annotator
+## Setting up Annotator
 
-Setting up the Annotator requires only a single line of code. Use jQuery to select the
+Setting up Annotator requires only a single line of code. Use jQuery to select the
 element that you would like to annotate eg. `<div id="content">...</div>` and
 call the `.annotator()` method on it:
 
@@ -55,8 +52,7 @@ jQuery(function ($) {
 });
 ```
 
-The Annotator will now be loaded in the `#content` element. Select some text
-to see it in action.
+Annotator will now be loaded on the `#content` element. Select some text to see it in action.
 
 ## Setting up the default plugins
 
@@ -122,7 +118,7 @@ this article. Or to create your own check the
 
 In order to keep your annotations around longer than a single page view you'll
 need to set up a store on your server or use an external service like
-[annotateit.org][#annotateit]. For more information on storing annotations
+[AnnotateIt][#annotateit]. For more information on storing annotations
 check out the [[Store Plugin]] on the wiki.
 
 [#download]: http://github.com/okfn/annotator/downloads
