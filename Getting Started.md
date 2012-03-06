@@ -1,6 +1,3 @@
-## CAUTION
-Some of this documentation is out of date (as of 2012-03-06). In particular, please follow instructions at http://annotateit.org for integration with AnnotateIt, rather than the directions below. This will be [fixed](/okfn/annotator/issues/105) in due course.
-
 ## The Annotator libraries
 
 To get the Annotator up and running on your website you'll need to:
@@ -79,7 +76,7 @@ This will setup the following:
  1. The [[Tags|Tags Plugin]], [[Filter|Filter Plugin]] &
     [[Unsupported|Unsupported Plugin]] plugins.
  2. The [[Auth|Auth Plugin]], [[Permissions|Permissions Plugin]] and [[Store|Store Plugin]] plugins, for interaction with the [AnnotateIt store][#annotateit].
- 3. If the [Showdown](coreyti/showdown) library has been included on the page the
+ 3. If the [Showdown](https://github.com/coreyti/showdown) library has been included on the page the
     [[Markdown|Markdown Plugin]] will also be loaded.
 
 You can further customise the plugins by providing an object containing options
@@ -90,12 +87,14 @@ jQuery(function ($) {
     // Customise the default plugin options with the third argument.
     $('#content').annotator()
                  .annotator('setupPlugins', {}, {
-                              Tags: false, // Disable the tags plugin.
-                              Filter: {
-                                addAnnotationFilter: false, // Turn off default annotation filter.
-                                filters: [{label: 'Quote', property: 'quote'}] // Add a quote filter.
-                              }
-                            });
+                   // Disable the tags plugin
+                   Tags: false,
+                   // Filter plugin options
+                   Filter: {
+                     addAnnotationFilter: false, // Turn off default annotation filter
+                     filters: [{label: 'Quote', property: 'quote'}] // Add a quote filter
+                   }
+                 });
 });
 ```
 
