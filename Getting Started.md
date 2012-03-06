@@ -1,4 +1,4 @@
-# CAUTION
+## CAUTION
 Some of this documentation is out of date (as of 2012-03-06). In particular, please follow instructions at http://annotateit.org for integration with AnnotateIt, rather than the directions below.
 
 ## The Annotator libraries
