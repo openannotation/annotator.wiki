@@ -8,58 +8,54 @@ To get the Annotator up and running on your website you'll need to:
 * Either: Link to a hosted version.
 * Or: deploy the annotator locally.
 
-NB: if you are using Wordpress there is already a [Annotator Wordpress plugin](http://wordpress.org/extend/plugins/annotator-for-wordpress/) which will take care of installing and integrating Annotator for you. ([wordpress plugin source code](https://github.com/okfn/annotator-wordpress)).
+NB: if you are using Wordpress there is already a [Annotator Wordpress plugin](http://wordpress.org/extend/plugins/annotator-for-wordpress/) which will take care of installing and integrating Annotator for you.
 
 ### Hosted Annotator Library
 
 For each Annotator release, we make available the following assets:
 
-```html
-  http://assets.annotateit.org/annotator/{version}/annotator-full.min.js
-  http://assets.annotateit.org/annotator/{version}/annotator.min.js
-  http://assets.annotateit.org/annotator/{version}/annotator.min.css
+```
+http://assets.annotateit.org/annotator/{version}/annotator-full.min.js
+http://assets.annotateit.org/annotator/{version}/annotator.min.js
+http://assets.annotateit.org/annotator/{version}/annotator.{pluginname}.min.js
+http://assets.annotateit.org/annotator/{version}/annotator.min.css
 ```
 
-Use `annotator-full.min.js` if you want to include both the core and the plugins. Use `annotator.min.js` instead if you need only the core.
+Use `annotator-full.min.js` if you want to include both the core and the plugins. Use `annotator.min.js` instead if you need only the core. You can add individual plugins by including the relevant `annotator.{pluginname}.min.js` files.
+
+For example, a full version of the Annotator can be loaded with the following code:
+
+```html
+<script src="http://assets.annotateit.org/annotator/v1.1.0/annotator-full.min.js"></script>
+<link rel="stylesheet" href="http://assets.annotateit.org/annotator/v1.1.0/annotator.min.css">
+```
 
 ### Deploy the Annotator Locally
 
-To do this visit the [download area][#download] and grab the latest version. Once unzipped you'll want the content of the _pkg/_ folder. This contains the annotator source code as well as the supported plugins.
+To do this visit the [download area][#download] and grab the latest version. This contains the annotator source code as well as the plugins developed as part of the Annotator project.
 
-## Including the Annotator on your webpage
+### Including the Annotator on your webpage
 
-You need to link the annotator javascript and css into your webpage. You will also need to include jQuery.
+You need to link the annotator Javascript and CSS into the page. You will also need to include jQuery >= 1.6.
 
-NOTE: The annotator requires jQuery 1.5 or greater.
-
-```html
-  <script src="/path/to/jquery.1.5.1.js"></script>
-  <script src="/path/to/annotator-full.min.js"></script>
-  <script src="/path/to/my-javascript.js"></script>
-```
-
-Then simply include the annotator CSS in the `<head>` of your document.
+NOTE: The annotator requires jQuery 1.6 or greater.
 
 ```html
-  <link rel="stylesheet" href="/path/to/annotator.min.css"></script>
-```
-
-Remember that you do not have to necessarily serve the annotator library from your site. In fact you can link directly to the minified JavaScript and CSS files that we make available on our servers. For example here's the javascript for including the full JavasScript code of Annotator version 1.0.0rc4.
-
-```html
-  <script src="http://assets.annotateit.org/annotator/v1.0.0rc4/annotator.min.js"></script>
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.7/jquery.min.js"></script>
+<script src="http://assets.annotateit.org/annotator/v1.1.0/annotator-full.min.js"></script>
+<link rel="stylesheet" href="http://assets.annotateit.org/annotator/v1.1.0/annotator.min.css">
 ```
 
 ## Setting up the Annotator
 
-Setting up the annotator is a single line of code. Use jQuery to select the
+Setting up the Annotator requires only a single line of code. Use jQuery to select the
 element that you would like to annotate eg. `<div id="content">...</div>` and
 call the `.annotator()` method on it:
 
 ```javascript
-  jQuery(function ($) {
+jQuery(function ($) {
     $('#content').annotator();
-  });
+});
 ```
 
 The Annotator will now be loaded in the `#content` element. Select some text
@@ -72,45 +68,35 @@ installs all the default plugins for you automatically. To run it just add a
 call to `.annotator("setupPlugins")`.
 
 ```javascript
-  jQuery(function ($) {
-    $('#content').annotator().annotator('setupPlugins');
-
-    // Include AnnotateIt credentials to load the store plugin.
-    $('#content').annotator().annotator('setupPlugins', {
-      userId:    'bill',
-      userName:  'Bill',
-      accountId: 'some-long-acccount-id',
-      authToken: 'an-even-longer-auth-token'
-    });
-  });
+jQuery(function ($) {
+    $('#content').annotator()
+                 .annotator('setupPlugins');
+});
 ```
 
 This will setup the following:
 
- 1. Include the [[Tags|Tags Plugin]], [[Filter|Filter Plugin]] &
+ 1. The [[Tags|Tags Plugin]], [[Filter|Filter Plugin]] &
     [[Unsupported|Unsupported Plugin]] plugins.
- 2. If credentials for the [AnnotateIt store][#annotateit] are provided it
-    will set up the [[Permissions|Permissions Plugin]] and [[Store|Store Plugin]]
-    plugin.
- 3. If the Showdown library has been included on the page the
+ 2. The [[Auth|Auth Plugin]], [[Permissions|Permissions Plugin]] and [[Store|Store Plugin]] plugins, for interaction with the [AnnotateIt store][#annotateit].
+ 3. If the [Showdown](coreyti/showdown) library has been included on the page the
     [[Markdown|Markdown Plugin]] will also be loaded.
 
 You can further customise the plugins by providing an object containing options
 for individual plugins. Or to disable a plugin set it's attribute to `false`.
 
 ```javascript
-  jQuery(function ($) {
-    $('#content').annotator().annotator('setupPlugins');
-
+jQuery(function ($) {
     // Customise the default plugin options with the third argument.
-    $('#content').annotator().annotator('setupPlugins', {}, {
-      Tags: false, // Disable the tags plugin.
-      Filter: {
-        addAnnotationFilter: false, // Turn off default annotation filter.
-        filters: [{label: 'Quote', property: 'quote'}] // Add a quote filter.
-      }
-    });
-  });
+    $('#content').annotator()
+                 .annotator('setupPlugins', {}, {
+                              Tags: false, // Disable the tags plugin.
+                              Filter: {
+                                addAnnotationFilter: false, // Turn off default annotation filter.
+                                filters: [{label: 'Quote', property: 'quote'}] // Add a quote filter.
+                              }
+                            });
+});
 ```
 
 ## Adding more plugins
@@ -123,9 +109,10 @@ name.
 Here we add the tags plugin to the page:
 
 ```javascript
-  jQuery(function ($) {
-    $('#content').annotator().annotator('addPlugin', 'Tags');
-  });
+jQuery(function ($) {
+    $('#content').annotator()
+                 .annotator('addPlugin', 'Tags');
+});
 ```
 
 For more information on available plugins check the navigation to the right of
