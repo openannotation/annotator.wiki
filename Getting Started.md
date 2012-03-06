@@ -71,7 +71,7 @@ jQuery(function ($) {
 });
 ```
 
-This will setup the following:
+This will set up the following:
 
  1. The [[Tags|Tags Plugin]], [[Filter|Filter Plugin]] &
     [[Unsupported|Unsupported Plugin]] plugins.
