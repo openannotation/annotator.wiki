@@ -27,6 +27,7 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [Roundup Plugin] (https://github.com/ezietsman/annotator ) - provide some integration with the Roundup ticket tracker . [plugin source code](https://github.com/ezietsman/annotator/blob/master/src/plugin/roundup.coffee)
  - [Margin Viewer Plugin](https://github.com/habeanf/annotator/blob/master/src/plugin/marginviewer.coffee) - to display annotations in the margins
  - [Heatmap Plugin](https://github.com/tilgovi/annotator/blob/heatmap/src/plugin/heatmap.coffee) - some heatmap related plugin 
+ - [Readmill Plugin](https://github.com/aron/annotator.readmill.js) - allows you to submit highlights and comments to [Readmill](http://readmill.com/)
 
 ### Backend stores
 
