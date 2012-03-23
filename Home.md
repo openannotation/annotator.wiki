@@ -40,7 +40,6 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
 
  - [[Creating a plugin|Plugin Development]]
  - [[Working on the Annotator|Development]]
- - [[Overview of Architecture|Architecture]]
 
 ## Contributors
 

@@ -29,25 +29,6 @@ The following options are available to the Auth plugin.
  - `autoFetch`: Whether to fetch the token when the plugin is loaded. Defaults
    to `true`
 
-#### token
+#### Token format
 
-The following properties can be applied to the Auth token.
-
- - `authToken`: An auth token calculated as per the specification.
- - `authTokenIssueTime`: The time the token was issued.
- - `authTokenTTL`: The time the token is active for.
- - `accountId`: The consumer account id on the store.
- - `userId`: The user id for the authenticating user.
-
-
-Example:
-
-```javascript
-  auth.setToken({
-    authToken: 'hashed-string',
-    authTokenIssueTime: 1299668564194,
-    authTokenTTL: 86400,
-    accountId: 'unique-string',
-    userId: 'alice'
-  });
-```
+For details of the token format, see the page on [[Annotator's Authentication system|Authentication]].
