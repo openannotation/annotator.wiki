@@ -38,35 +38,29 @@ Users will typically register with the Consumer -- we make no assumptions about 
 
 ## Technical specification
 
-It's unlikely you'll need to understand all of the following to get up and running using AnnotateIt, but it might come in handy if you want to write your own Service Provider.
+It's unlikely you'll need to understand all of the following to get up and running using AnnotateIt -- you can probably just copy and paste the Python example given below -- but it's worth reading what follows if you're doing anything unusual (such as giving out tokens to unauthenticated users).
 
-A typical `authToken` comprises five parts:
+The Annotator `authToken` is a type of [JSON Web Token](http://openid.net/specs/draft-jones-json-web-token-07.html). This document won't describe the details of the JWT specification, other than to say that the token payload is signed by the consumer secret with the HMAC-SHA256 algorithm, allowing the backend to verify that the contents of the token haven't been interfered with while travelling from the consumer. Numerous language implementations exist already ([PyJWT](http://pypi.python.org/pypi/PyJWT), [jwt](https://rubygems.org/gems/jwt) for Ruby, [php-jwt](https://github.com/progrium/php-jwt)...).
 
-1. `consumerKey` = the key issued to C by SP
-2. `userId` = the **unique** identifier of U on C's website
-3. `authTokenIssueTime` = the ISO8601 formatted time at which the token was issued
-4. `authTokenTTL` = the length of time (in seconds) for which the token is valid (agreed when C obtained key/secret from SP, and usually 86400 seconds, or 1 day)
-5. `authToken` = the auth token itself, defined below
+The required contents of the token payload are:
 
-and might look something like this:
 
-```json
-{
-  "authToken": "2a83829a12758b9ebe37ad8facbdb1e740e0436d8915363c6f9f2a8868f51cf1", 
-  "consumerKey": "annotateit", 
-  "authTokenTTL": 86400, 
-  "userId": "joebloggs", 
-  "authTokenIssueTime": "2012-02-01T17:47:56.917271+00:00"
-}
-```
+key           | description                                                                    | example
+------------- | ------------------------------------------------------------------------------ | ------------------------
+`consumerKey` | the consumer key issued by the backend store                                   | `"602368a0e905492fae87697edad14c3a"`
+`userId`      | the consumer's **unique** identifier for the user to whom the token was issued | `"alice"`
+`issuedAt`    | the ISO8601 time at which the token was issued                                 | `"2012-03-23T10:51:18Z"`
+`ttl`         | the number of seconds after `issuedAt` for which the token is valid            | `86400`
 
-The `authToken` itself is computed as `sha256(consumerSecret + userId + authTokenIssueTime)`.
+You may wish the payload to contain other information (e.g. `userRole` or `userGroups`) and arbitrary additional keys may be added to the token. This will only be useful if the Annotator client and the SP pay attention to these keys.
+
+Lastly, note that the Annotator frontend does **not** verify the authenticity of the tokens it receives. Only the SP is required to verify authenticity of auth tokens before authorizing a request from the Annotator frontend.
 
 For reference, here's a Python implementation of a token generator, suitable for dropping straight into your [Flask](http://flask.pocoo.org) or [Django](https://www.djangoproject.com/) project:
 
 ```python
 import datetime
-import hashlib
+import jwt
 
 # Replace these with your details
 CONSUMER_KEY = 'yourconsumerkey'
@@ -88,19 +82,18 @@ class Utc(datetime.tzinfo):
 UTC = Utc()
 
 def generate_token(user_id):
-    issue_time = datetime.datetime.now(UTC).isoformat()
-    token = hashlib.sha256(CONSUMER_SECRET + user_id + issue_time).hexdigest()
+    return jwt.encode({
+      'consumerKey': CONSUMER_KEY,
+      'userId': user_id,
+      'issuedAt': _now().isoformat(),
+      'ttl': CONSUMER_TTL
+    }, CONSUMER_SECRET)
 
-    return dict(
-        consumerKey=CONSUMER_KEY,
-        authToken=token,
-        authTokenIssueTime=issue_time,
-        authTokenTTL=CONSUMER_TTL,
-        userId=user_id
-    )
+def _now():
+    return datetime.datetime.now(UTC).replace(microsecond=0)
 ```
 
-Now all you need to do is expose an endpoint in your web application that returns a JSON copy of the token dict to logged-in users (say, http://example.com/api/token), and you can set up the Annotator like so:
+Now all you need to do is expose an endpoint in your web application that returns the token to logged-in users (say, http://example.com/api/token), and you can set up the Annotator like so:
 
 ```javascript
 $(body).annotator()
