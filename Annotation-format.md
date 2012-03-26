@@ -26,7 +26,7 @@ An annotation is a JSON document that contains a number of fields describing the
         "update": [],
         "delete": []
       }
-}
+    }
 ```
 
 Note that this annotation includes some info stored by plugins (notably the [[Permissions Plugin]] and [[Tags Plugin]]).
