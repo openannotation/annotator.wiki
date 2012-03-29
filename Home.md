@@ -43,7 +43,7 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
 
 ## Who's Using It
 
-* [Open Shakespeare](http://openshakespeare.org/) for making community-created critical editions of Shakespeare's works - see, for example, [Hamlet on Open Shakespeare](http://openshakespeare.org/work/hamlet)
+* [Open Shakespeare](http://openshakespeare.org/) for making community-created critical editions of Shakespeare's works - see, for example, [Annotated Hamlet on Open Shakespeare](http://openshakespeare.org/work/hamlet)
 * [Siyavula](http://projects.siyavula.com/) - for annotating textbooks
 
 ## Contributors
