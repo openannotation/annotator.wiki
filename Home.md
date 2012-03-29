@@ -41,6 +41,11 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [[Creating a plugin|Plugin Development]]
  - [[Working on the Annotator|Development]]
 
+## Who's Using It
+
+* [Open Shakespeare](http://openshakespeare.org/) for making community-created critical editions of Shakespeare's works - see, for example, [Hamlet on Open Shakespeare](http://openshakespeare.org/work/hamlet)
+* [Siyavula](http://projects.siyavula.com/) - for annotating textbooks
+
 ## Contributors
 
 If you'd like to contribute to the wiki you can do so using the GitHub interface
