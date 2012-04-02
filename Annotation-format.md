@@ -31,4 +31,4 @@ An annotation is a JSON document that contains a number of fields describing the
 
 Note that this annotation includes some info stored by plugins (notably the [[Permissions Plugin]] and [[Tags Plugin]]).
 
-This basic schema can be added to by plugins -- any fields added by frontend should be preserved by backend implementations. For example, the [[Store Plugin]] (which adds persistence of annotations) allow you to specify arbitrary additional fields using the `annotationData` attribute.
+This basic schema is **completely extensible**. It can be added to by plugins, and any fields added by the frontend should be preserved by backend implementations. For example, the [[Store Plugin]] (which adds persistence of annotations) allow you to specify arbitrary additional fields using the `annotationData` attribute.
