@@ -34,7 +34,7 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [annotator-store](https://github.com/okfn/annotator-store) - the OKFN's reference implementation of the Annotator Store, used to run [AnnotateIt](http://annotateit.org)
  - [roundup fork](https://github.com/ezietsman/annotator-store/) - provide some integration with the Roundup ticket tracker
  - [django-mongo-annotator](https://gitorious.org/django-mongo-annotator/) - store based on Python, Django and MongoDB.
- - [annotator-store-flask](https://github.com/nickstenning/annotator-store-flask/) - older and very simple store based on Python, Flask and Elixir/SQLite. 
+ - **DEPRECATED** [annotator-store-flask](https://github.com/nickstenning/annotator-store-flask/) - older and very simple store based on Python, Flask and Elixir/SQLite. 
 
 ## Developers
 
