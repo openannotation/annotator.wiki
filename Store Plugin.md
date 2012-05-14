@@ -39,7 +39,7 @@ notifications if a request to the store fails.
 
 Adding the store plugin to the annotator is very simple. Simply add the annotator
 to the page using the `.annotator()` jQuery plugin and retrieve the annotator
-object using `.data('annotator')`. Then add the `Tags` plugin.
+object using `.data('annotator')`. Then add the `Store` plugin.
 
 ```javascript
 var content = $('#content').annotator();
