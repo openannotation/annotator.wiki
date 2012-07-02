@@ -40,7 +40,7 @@ Users will typically register with the Consumer -- we make no assumptions about 
 
 It's unlikely you'll need to understand all of the following to get up and running using AnnotateIt -- you can probably just copy and paste the Python example given below -- but it's worth reading what follows if you're doing anything unusual (such as giving out tokens to unauthenticated users).
 
-The Annotator `authToken` is a type of [JSON Web Token](http://openid.net/specs/draft-jones-json-web-token-07.html). This document won't describe the details of the JWT specification, other than to say that the token payload is signed by the consumer secret with the HMAC-SHA256 algorithm, allowing the backend to verify that the contents of the token haven't been interfered with while travelling from the consumer. Numerous language implementations exist already ([PyJWT](http://pypi.python.org/pypi/PyJWT), [jwt](https://rubygems.org/gems/jwt) for Ruby, [php-jwt](https://github.com/progrium/php-jwt)...).
+The Annotator `authToken` is a type of [JSON Web Token](http://openid.net/specs/draft-jones-json-web-token-07.html). This document won't describe the details of the JWT specification, other than to say that the token payload is signed by the consumer secret with the HMAC-SHA256 algorithm, allowing the backend to verify that the contents of the token haven't been interfered with while travelling from the consumer. Numerous language implementations exist already ([PyJWT](http://pypi.python.org/pypi/PyJWT), [jwt](https://rubygems.org/gems/jwt) for Ruby, [php-jwt](https://github.com/progrium/php-jwt), [JWT-CodeIgniter](https://github.com/b3457m0d3/JWT-CodeIgniter)...).
 
 The required contents of the token payload are:
 
