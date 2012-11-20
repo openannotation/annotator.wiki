@@ -20,8 +20,8 @@ Use `annotator-full.min.js` if you want to include both the core and all plugins
 For example, a full version of the Annotator can be loaded with the following code:
 
 ```html
-<script src="http://assets.annotateit.org/annotator/v1.1.0/annotator-full.min.js"></script>
-<link rel="stylesheet" href="http://assets.annotateit.org/annotator/v1.1.0/annotator.min.css">
+<script src="http://assets.annotateit.org/annotator/v1.2.5/annotator-full.min.js"></script>
+<link rel="stylesheet" href="http://assets.annotateit.org/annotator/v1.2.5/annotator.min.css">
 ```
 
 ### Deploy the Annotator Locally
