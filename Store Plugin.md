@@ -85,7 +85,7 @@ Example:
 
 ```javascript
   $('#content').annotator('addPlugin', 'Store', {
-    uri: '/store/endpoint'
+    prefix: '/store/endpoint'
   });
 ```
 
