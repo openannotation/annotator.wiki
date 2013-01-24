@@ -35,6 +35,7 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [roundup fork](https://github.com/ezietsman/annotator-store/) - provide some integration with the Roundup ticket tracker
  - [django-mongo-annotator](https://gitorious.org/django-mongo-annotator/) - store based on Python, Django and MongoDB.
  - [annotator-fluidinfo](https://github.com/kartiksubbarao/annotator-fluidinfo) - Fluidinfo store written in Perl, uses the Mojolicious and Net::Fluidinfo modules
+ - [annotator-php](https://github.com/julien-c/annotator-php) - Annotator store built in PHP (Silex) and MongoDB
  - **DEPRECATED** [annotator-store-flask](https://github.com/nickstenning/annotator-store-flask/) - older and very simple store based on Python, Flask and Elixir/SQLite. 
 
 ## Developers
