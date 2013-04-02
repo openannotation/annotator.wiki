@@ -1,4 +1,4 @@
-The Auth plugin compliments the [[Store Plugin]] by providing authentication
+The Auth plugin complements the [[Store Plugin]] by providing authentication
 for requests. This may be necessary if you are running the Store on a separate
 domain or using a third party service like annotateit.org.
 
