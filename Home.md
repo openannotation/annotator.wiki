@@ -28,7 +28,7 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [Margin Viewer Plugin](https://github.com/habeanf/annotator/blob/master/src/plugin/marginviewer.coffee) - to display annotations in the margins
  - [Heatmap Plugin](https://github.com/tilgovi/annotator/blob/heatmap/src/plugin/heatmap.coffee) - some heatmap related plugin 
  - [Readmill Plugin](https://github.com/aron/annotator.readmill.js) - allows you to submit highlights and comments to [Readmill](http://readmill.com/)
- - [Drupal module](https://github.com/sanduhrs/annotator) - A Drupal module that integrates Annotator with your Drupal site.
+ - [Drupal module](https://github.com/sanduhrs/drupal-annotator) - A Drupal module that integrates Annotator with your Drupal site.
 
 ### Backend stores
 
