@@ -28,7 +28,7 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [Margin Viewer Plugin](https://github.com/habeanf/annotator/blob/master/src/plugin/marginviewer.coffee) - to display annotations in the margins
  - [Heatmap Plugin](https://github.com/tilgovi/annotator/blob/heatmap/src/plugin/heatmap.coffee) - some heatmap related plugin 
  - [Readmill Plugin](https://github.com/aron/annotator.readmill.js) - allows you to submit highlights and comments to [Readmill](http://readmill.com/)
- - [Drupal module](https://github.com/sanduhrs/drupal-annotator) - A Drupal module that integrates Annotator with your Drupal site.
+ - [Drupal module](http://drupal.org/project/annotator) - A Drupal module that integrates Annotator with your Drupal site.
 
 ### Backend stores
 
@@ -37,7 +37,7 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [django-mongo-annotator](https://gitorious.org/django-mongo-annotator/) - store based on Python, Django and MongoDB.
  - [annotator-fluidinfo](https://github.com/kartiksubbarao/annotator-fluidinfo) - Fluidinfo store written in Perl, uses the Mojolicious and Net::Fluidinfo modules
  - [annotator-php](https://github.com/julien-c/annotator-php) - Annotator store built in PHP (Silex) and MongoDB
- - [Drupal module](https://github.com/sanduhrs/annotator) - Provides an entity based backend-store.
+ - [Drupal module](http://drupal.org/project/annotator) - Provides an Drupal based backend-store.
  - **DEPRECATED** [annotator-store-flask](https://github.com/nickstenning/annotator-store-flask/) - older and very simple store based on Python, Flask and Elixir/SQLite. 
 
 ## Developers
