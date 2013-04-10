@@ -29,6 +29,8 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [Heatmap Plugin](https://github.com/tilgovi/annotator/blob/heatmap/src/plugin/heatmap.coffee) - some heatmap related plugin 
  - [Readmill Plugin](https://github.com/aron/annotator.readmill.js) - allows you to submit highlights and comments to [Readmill](http://readmill.com/)
  - [Drupal module](http://drupal.org/project/annotator) - A Drupal module that integrates Annotator with your Drupal site.
+ - [Annotorious](http://annotorious.github.io/plug-outs/okfn-annotator.html) - a plugin that integrates
+   the Annotorious image annotation library with Annotator 
 
 ### Backend stores
 
