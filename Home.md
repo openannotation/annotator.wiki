@@ -31,6 +31,9 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [Drupal module](http://drupal.org/project/annotator) - A Drupal module that integrates Annotator with your Drupal site.
  - [Annotorious](http://annotorious.github.io/plug-outs/okfn-annotator.html) - a plugin that integrates
    the Annotorious image annotation library with Annotator 
+ - [lorestore Plugin](https://github.com/uq-eresearch/annotator/blob/master/src/plugin/lorestore.coffee) - an alternate store plugin that provides compatibility with OpenAnnotation as implemented by [lorestore](https://github.com/uq-eresearch/lorestore)
+ - [Motivations Plugin](https://github.com/uq-eresearch/annotator/blob/master/src/plugin/motivations.coffee) - allows OA motivations to be attached to annotations
+ - [Prov Plugin](https://github.com/uq-eresearch/annotator/blob/master/src/plugin/prov.coffee) - displays OA provenance properties in annotation viewer
 
 ### Backend stores
 
@@ -53,6 +56,7 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
 * [Siyavula](http://projects.siyavula.com/) - for annotating textbooks
 * [Hypothes.is](http://hypothes.is/)
 * [PaperGrader.org](http://papergrader.org/) - for annotating and grading academic papers
+* [AustESE](http://austese.net/) - for annotations in the context of electronic scholarly editions
 
 ## Contributors
 
