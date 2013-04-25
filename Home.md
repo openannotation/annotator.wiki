@@ -43,6 +43,7 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [annotator-fluidinfo](https://github.com/kartiksubbarao/annotator-fluidinfo) - Fluidinfo store written in Perl, uses the Mojolicious and Net::Fluidinfo modules
  - [annotator-php](https://github.com/julien-c/annotator-php) - Annotator store built in PHP (Silex) and MongoDB
  - [Drupal module](http://drupal.org/project/annotator) - Provides an Drupal based backend-store.
+ - [MIT Annotation Data Store](https://github.com/hyperstudio/MIT-Annotation-Data-Store) - An annotator-compatible data store written in Node.js + Express.js + MongoDB. Extended by @rsimon to accommodate the [Annotorious image annotation plug-in](http://annotorious.github.com/plug-outs/okfn-annotator.html).
  - **DEPRECATED** [annotator-store-flask](https://github.com/nickstenning/annotator-store-flask/) - older and very simple store based on Python, Flask and Elixir/SQLite. 
 
 ## Developers
