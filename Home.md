@@ -58,6 +58,7 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
 * [Hypothes.is](http://hypothes.is/)
 * [PaperGrader.org](http://papergrader.org/) - for annotating and grading academic papers
 * [AustESE](http://austese.net/) - for annotations in the context of electronic scholarly editions
+* [Annotation Studio](http://www.annotationstudio.org/) - an annotation tool for teaching and learning in the humanities, from MIT hyperstudio.
 
 ## Contributors
 
