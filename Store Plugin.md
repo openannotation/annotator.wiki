@@ -118,7 +118,7 @@ Example:
   $('#content').annotator('addPlugin', 'Store', {
     loadFromSearch: {
       'limit': 0,
-      'all_fields': 1
+      'all_fields': 1,
       'uri': 'http://this/document/only'
     }
   });
