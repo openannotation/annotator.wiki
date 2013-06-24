@@ -69,28 +69,16 @@ CONSUMER_SECRET = 'yourconsumersecret'
 # Only change this if you're sure you know what you're doing
 CONSUMER_TTL = 86400
 
-ZERO = datetime.timedelta(0)
-class Utc(datetime.tzinfo):
-    def utcoffset(self, dt):
-        return ZERO
-
-    def tzname(self, dt):
-        return "UTC"
-
-    def dst(self, dt):
-        return ZERO
-UTC = Utc()
-
 def generate_token(user_id):
     return jwt.encode({
       'consumerKey': CONSUMER_KEY,
       'userId': user_id,
-      'issuedAt': _now().isoformat(),
+      'issuedAt': _now().isoformat() + 'Z',
       'ttl': CONSUMER_TTL
     }, CONSUMER_SECRET)
 
 def _now():
-    return datetime.datetime.now(UTC).replace(microsecond=0)
+    return datetime.datetime.utcnow().replace(microsecond=0)
 ```
 
 Now all you need to do is expose an endpoint in your web application that returns the token to logged-in users (say, http://example.com/api/token), and you can set up the Annotator like so:
