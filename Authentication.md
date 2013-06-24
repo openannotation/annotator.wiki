@@ -8,7 +8,7 @@ The simplest way to explain the role of the authentication system is by example.
 key/secret" pair.
 
 3. Alice's users (Bob is one of them) login to her DocLand, and
-receive an authentication token, which is a cryptographic hash of
+receive an authentication token, which is a cryptographic combination of
 (among other things) their unique user ID at DocLand, and DocLand's
 "consumer secret".
 
