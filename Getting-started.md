@@ -51,8 +51,21 @@ jQuery(function ($) {
     $('#content').annotator();
 });
 ```
-
 Annotator will now be loaded on the `#content` element. Select some text to see it in action.
+
+## Options
+
+You can optionally specify options:
+
+* readOnly - True to allow viewing annotations, but not creating or editing them.  Defaults to false.
+
+```javascript
+jQuery(function ($) {
+    $('#content').annotator({
+        readOnly: true
+    });
+});
+```
 
 ## Setting up the default plugins
 
