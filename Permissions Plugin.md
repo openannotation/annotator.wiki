@@ -150,59 +150,59 @@ annotator.addPlugin('Permissions', {
 userString({id: 6, name:'Alice'}) // => Returns 'Alice'
 ```
 
-#### userAuthorize(user, token)
+#### userAuthorize(action, annotation, user)
 
-This is another callback that allows you to implement your own authorization logic. It receives a user property and a permissions token. Your function will check to see if the user can perform an action based on the token.
+This is another callback that allows you to implement your own authorization logic. It receives three arguments:
 
-The default implementation assumes that the user is a simple string and the tokens used are also strings so simply checks that one equals the other.
+ - `action`: Action that is being checked, 'update', 'delete' or 'admin'. 'create' does not call this callback
+ - `annotation`: The entire annotation object; note that the permissions subobject is at `annotation.permissions`
+ - `user`: current user, as passed in to the permissions plugin
+
+Your function will check to see if the user can perform an action based on these values.
+
+The default implementation assumes that the user is a simple string and the tokens used (within `annotation.permissions`) are also strings so simply checks that the user is one of the tokens for the current action.
 
 ```javascript
 // This is the default implementation as an example.
 annotator.addPlugin('Permissions', {
   user: 'Alice',
-  userAuthorize: function (user, token) {
-    return user === token;
-  }
+    userAuthorize: function(action, annotation, user) {
+      var token, tokens, _i, _len;
+      if (annotation.permissions) {
+        tokens = annotation.permissions[action] || [];
+        if (tokens.length === 0) {
+          return true;
+        }
+        for (_i = 0, _len = tokens.length; _i < _len; _i++) {
+          token = tokens[_i];
+          if (this.userId(user) === token) {
+            return true;
+          }
+        }
+        return false;
+      } else if (annotation.user) {
+        if (user) {
+          return this.userId(user) === this.userId(annotation.user);
+        } else {
+          return false;
+        }
+      }
+      return true;
+    },
 });
 // When called.
-userAuthorize('Alice', 'Alice') // => Returns true
-userAuthorize('Alice', 'Bob')   // => Returns false
+userAuthorize('update', aliceAnnotation, 'Alice') // => Returns true
+userAuthorize('Alice', bobAnnotation, 'Bob')   // => Returns false
 ```
+<!-- There is code for this in the history.  However, it used the old, simpler API signature, which no longer applies.  Thus, updating it is required. -->
+A more complex example might involve you wanting to have a groups property on your user object. If the user is a member of the 'Admin' group they can perform any action on the annotation.
 
-A more complex example might involve you wanting to have a groups property on your user object. If the user is a member of the 'Admin' group they can perform any action on the annotation. This might be implemented like so:
-
-```javascript
-// This is the default implementation as an example.
-annotator.addPlugin('Permissions', {
-  user: {
-    id: 6,
-    name:'Alice',
-    group: 'user'
-  },
-  // Either Alice or the group admin can perform actions on these annotations.
-  permissions: {
-    'read':   [6, 'group:Admin'],
-    'update': [6, 'group:Admin'],
-    'delete': [6, 'group:Admin'],
-    'admin':  [6, 'group:Admin']
-  }, 
-  userAuthorize: function (user, token) {
-    // If the token is our admin token and the user
-    // is in the admin group then authorise.
-    if (token === 'group:Admin' && user.group === 'Admin') {
-      return true;
-    }
-
-    // If it's not an admin token check the id.
-    return user.id === token;
-  }
-});
 // When called by a normal user.
-userAuthorize({ id: 1, group: 'user' },  'group:Admin')  // => Returns false
+userAuthorize('update', adminAnnotation, { id: 1, group: 'user' })  // => Returns false
 
 // When called by an admin.
-userAuthorize({ id: 2, group: 'Admin' }, 'group:Admin')  // => Returns true
+userAuthorize('update', adminAnnotation, { id: 2, group: 'Admin' })  // => Returns true
 
 // When called by the owner.
-userAuthorize({ id: 6, group: 'user' },  6)              // => Returns true
+userAuthorize('update', regularAnnotation, ownerOfRegularAnnotation) // => Returns true
 ```
