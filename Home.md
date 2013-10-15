@@ -34,6 +34,9 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [lorestore Plugin](https://github.com/uq-eresearch/annotator/blob/master/src/plugin/lorestore.coffee) - an alternate store plugin that provides compatibility with OpenAnnotation as implemented by [lorestore](https://github.com/uq-eresearch/lorestore)
  - [Motivations Plugin](https://github.com/uq-eresearch/annotator/blob/master/src/plugin/motivations.coffee) - allows OA motivations to be attached to annotations
  - [Prov Plugin](https://github.com/uq-eresearch/annotator/blob/master/src/plugin/prov.coffee) - displays OA provenance properties in annotation viewer
+ - [Share-annotator](https://github.com/danielcebrian/share-annotator) - share text and video annotations using social networks or email
+ - [Geolocation-annotator](https://github.com/danielcebrian/geolocation-annotator) - set the current user position with HTML5 geolocation to the annotation
+ - [richText-annotator](https://github.com/danielcebrian/richText-annotator) - richText give you the possibility to add rich media (rich text, pictures, movies, sounds, ...) using [Tinymce](http://www.tinymce.com/) in your annotations
 
 ### Backend stores
 
