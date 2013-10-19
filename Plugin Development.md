@@ -54,8 +54,8 @@ when the plugin was added.
   Annotator.Plugin.Message = function (element, message) {
     var plugin = {};
 
-    plugin.pluginInit: function () {
-        annotator.viewer.addField({
+    plugin.pluginInit = function () {
+        this.annotator.viewer.addField({
           load: function (field, annotation) {
             field.innerHTML = message;
           }
