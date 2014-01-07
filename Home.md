@@ -37,6 +37,7 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [Share-annotator](https://github.com/danielcebrian/share-annotator) - share text and video annotations using social networks or email
  - [Geolocation-annotator](https://github.com/danielcebrian/geolocation-annotator) - set the current user position with HTML5 geolocation to the annotation
  - [richText-annotator](https://github.com/danielcebrian/richText-annotator) - richText give you the possibility to add rich media (rich text, pictures, movies, sounds, ...) using [Tinymce](http://www.tinymce.com/) in your annotations
+ - [Symfony-annotator](https://packagist.org/packages/caxy/annotation-bundle) - Symfony Bundle using Annotator and the Store plugin.
 
 ### Backend stores
 
