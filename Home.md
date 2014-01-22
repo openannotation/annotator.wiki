@@ -1,6 +1,6 @@
 This is the [Annotator][#annotator] wiki. Annotator's documentation has recently
 moved into the main repository and can be browsed at
-http://annotator.readthedocs.org/.
+http://docs.annotatorjs.org/.
 
 ### Plugins (3rd party)
 
