@@ -1,22 +1,6 @@
-This is the [Annotator][#annotator] wiki. While Annotator has extensive inline documentation, the wiki is your best starting point for simple use of the Annotator, and is the canonical resource for information not provided in the [README](https://github.com/okfn/annotator#readme) or code.
-
-## Contents
-
- - [[Getting Started]] - using the Annotator
- - [[Annotation Format]] - overview of the serialization of annotations
- - [[Authentication]] - documentation of authentication system
- - [[Storage]] - storage of annotations and available back-ends
- - [[I18N]] - internationalization and localization
-
-### Plugins (shipped with Annotator)
-
- - [[Store Plugin]] - support for saving and loading annotations from a remote web store
- - [[Permissions Plugin]] - support for controlling who can view/edit annotations
- - [[Auth Plugin]] - support for the Annotator Store [[authentication system|Authentication]]
- - [[Tags Plugin]] - tag annotations
- - [[Unsupported Plugin]] - show a notification if the browser doesn't support Annotator
- - [[Markdown Plugin]] - parse annotation text as [Markdown](http://daringfireball.net/projects/markdown)
- - [[Filter Plugin]] - show a filter bar to selectively display annotations
+This is the [Annotator][#annotator] wiki. Annotator's documentation has recently
+moved into the main repository and can be browsed at
+http://annotator.readthedocs.org/.
 
 ### Plugins (3rd party)
 
@@ -26,11 +10,11 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [Categories Plugin] (https://github.com/ezietsman/annotator ) - assign pre-defined categories to annotation and highlight each with different colors. (There is a pull request pending that is not yet fully integrated (waiting for tests)). This does not work with HEAD for now and requires a full check out of the fork (based on a slightly older  fork). [plugin source code](https://github.com/ezietsman/annotator/blob/master/src/plugin/categories.coffee)
  - [Roundup Plugin] (https://github.com/ezietsman/annotator ) - provide some integration with the Roundup ticket tracker . [plugin source code](https://github.com/ezietsman/annotator/blob/master/src/plugin/roundup.coffee)
  - [Margin Viewer Plugin](https://github.com/habeanf/annotator/blob/master/src/plugin/marginviewer.coffee) - to display annotations in the margins
- - [Heatmap Plugin](https://github.com/tilgovi/annotator/blob/heatmap/src/plugin/heatmap.coffee) - some heatmap related plugin 
+ - [Heatmap Plugin](https://github.com/tilgovi/annotator/blob/heatmap/src/plugin/heatmap.coffee) - some heatmap related plugin
  - [Readmill Plugin](https://github.com/aron/annotator.readmill.js) - allows you to submit highlights and comments to [Readmill](http://readmill.com/)
  - [Drupal module](http://drupal.org/project/annotator) - A Drupal module that integrates Annotator with your Drupal site.
  - [Annotorious](http://annotorious.github.io/plug-outs/okfn-annotator.html) - a plugin that integrates
-   the Annotorious image annotation library with Annotator 
+   the Annotorious image annotation library with Annotator
  - [lorestore Plugin](https://github.com/uq-eresearch/annotator/blob/master/src/plugin/lorestore.coffee) - an alternate store plugin that provides compatibility with OpenAnnotation as implemented by [lorestore](https://github.com/uq-eresearch/lorestore)
  - [Motivations Plugin](https://github.com/uq-eresearch/annotator/blob/master/src/plugin/motivations.coffee) - allows OA motivations to be attached to annotations
  - [Prov Plugin](https://github.com/uq-eresearch/annotator/blob/master/src/plugin/prov.coffee) - displays OA provenance properties in annotation viewer
@@ -49,12 +33,7 @@ This is the [Annotator][#annotator] wiki. While Annotator has extensive inline d
  - [annotator-store-lite](https://github.com/ikr/annotator-store-lite) - Another PHP implementation of a store, using SQLite; test-driven, Vagrant-ized
  - [Drupal module](http://drupal.org/project/annotator) - Provides an Drupal based backend-store.
  - [MIT Annotation Data Store](https://github.com/hyperstudio/MIT-Annotation-Data-Store) - An annotator-compatible data store written in Node.js + Express.js + MongoDB. Extended by @rsimon to accommodate the [Annotorious image annotation plug-in](http://annotorious.github.com/plug-outs/okfn-annotator.html).
- - **DEPRECATED** [annotator-store-flask](https://github.com/nickstenning/annotator-store-flask/) - older and very simple store based on Python, Flask and Elixir/SQLite. 
-
-## Developers
-
- - [[Creating a plugin|Plugin Development]]
- - [[Working on the Annotator|Development]]
+ - **DEPRECATED** [annotator-store-flask](https://github.com/nickstenning/annotator-store-flask/) - older and very simple store based on Python, Flask and Elixir/SQLite.
 
 ## Who's Using It
 
