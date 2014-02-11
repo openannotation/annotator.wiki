@@ -22,6 +22,7 @@ http://docs.annotatorjs.org/.
  - [Geolocation-annotator](https://github.com/danielcebrian/geolocation-annotator) - set the current user position with HTML5 geolocation to the annotation
  - [richText-annotator](https://github.com/danielcebrian/richText-annotator) - richText give you the possibility to add rich media (rich text, pictures, movies, sounds, ...) using [Tinymce](http://www.tinymce.com/) in your annotations
  - [Symfony-annotator](https://packagist.org/packages/caxy/annotation-bundle) - Symfony Bundle using Annotator and the Store plugin.
+ - [tags-annotator](https://github.com/lduarte1991/tags-annotator) - Allows you to set pre-determined tags with color differentiators as well as let the users input their own personal tags in a tokenized way.
 
 ### Backend stores
 
