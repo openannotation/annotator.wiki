@@ -44,6 +44,7 @@ http://docs.annotatorjs.org/.
 * [PaperGrader.org](http://papergrader.org/) - for annotating and grading academic papers
 * [AustESE](http://austese.net/) - for annotations in the context of electronic scholarly editions
 * [Annotation Studio](http://www.annotationstudio.org/) - an annotation tool for teaching and learning in the humanities, from MIT hyperstudio.
+* [Universitat Oberta de Catalunya] (http://www.uoc.edu/) - for annotating subjects.
 
 ## Contributors
 
