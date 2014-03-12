@@ -23,7 +23,7 @@ http://docs.annotatorjs.org/.
  - [richText-annotator](https://github.com/danielcebrian/richText-annotator) - richText give you the possibility to add rich media (rich text, pictures, movies, sounds, ...) using [Tinymce](http://www.tinymce.com/) in your annotations
  - [Symfony-annotator](https://packagist.org/packages/caxy/annotation-bundle) - Symfony Bundle using Annotator and the Store plugin.
  - [tags-annotator](https://github.com/lduarte1991/tags-annotator) - Allows you to set pre-determined tags with color differentiators as well as let the users input their own personal tags in a tokenized way.
-- [Panel Viewer Plugin](https://github.com/albertjuhe/annotator_view) - Allows you to view the annotations in a panel in the right side. You can delete, expand, collapse the panel and find annotations.
+ - [Panel Viewer Plugin](https://github.com/albertjuhe/annotator_view) - Allows you to view the annotations in a panel in the right side. You can delete, expand, collapse the panel and find annotations.
 
 ### Backend stores
 
