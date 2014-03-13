@@ -35,6 +35,7 @@ http://docs.annotatorjs.org/.
  - [annotator-store-lite](https://github.com/ikr/annotator-store-lite) - Another PHP implementation of a store, using SQLite; test-driven, Vagrant-ized
  - [Drupal module](http://drupal.org/project/annotator) - Provides an Drupal based backend-store.
  - [MIT Annotation Data Store](https://github.com/hyperstudio/MIT-Annotation-Data-Store) - An annotator-compatible data store written in Node.js + Express.js + MongoDB. Extended by @rsimon to accommodate the [Annotorious image annotation plug-in](http://annotorious.github.com/plug-outs/okfn-annotator.html).
+ - [annotator store nodejs](https://github.com/albertjuhe/annotator_nodejs_store) An annotator aplication with a nodejs, express.js, socket.io and MySQL.  
  - **DEPRECATED** [annotator-store-flask](https://github.com/nickstenning/annotator-store-flask/) - older and very simple store based on Python, Flask and Elixir/SQLite.
 
 ## Who's Using It
