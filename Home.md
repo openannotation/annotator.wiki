@@ -24,6 +24,7 @@ http://docs.annotatorjs.org/.
  - [Symfony-annotator](https://packagist.org/packages/caxy/annotation-bundle) - Symfony Bundle using Annotator and the Store plugin.
  - [tags-annotator](https://github.com/lduarte1991/tags-annotator) - Allows you to set pre-determined tags with color differentiators as well as let the users input their own personal tags in a tokenized way.
  - [Panel Viewer Plugin](https://github.com/albertjuhe/annotator_view) - Universitat Oberta de Catalunya - Allows you to view the annotations in a panel in the right side. You can delete, expand, collapse the panel and find annotations.
+ - [OpenVideoAnnotation](https://github.com/CtrHellenicStudies/OpenVideoAnnotation) - plugin to create annotations in video-js using annotator.
 
 ### Backend stores
 
@@ -47,6 +48,7 @@ http://docs.annotatorjs.org/.
 * [AustESE](http://austese.net/) - for annotations in the context of electronic scholarly editions
 * [Annotation Studio](http://www.annotationstudio.org/) - an annotation tool for teaching and learning in the humanities, from MIT hyperstudio.
 * [Universitat Oberta de Catalunya] (http://www.uoc.edu/) - for annotating subjects.
+* [OpenVideoAnnotation] (http://openvideoannotation.org/) - service for video annotations.
 
 ## Contributors
 
