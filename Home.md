@@ -49,6 +49,7 @@ http://docs.annotatorjs.org/.
 * [Annotation Studio](http://www.annotationstudio.org/) - an annotation tool for teaching and learning in the humanities, from MIT hyperstudio.
 * [Universitat Oberta de Catalunya] (http://www.uoc.edu/) - for annotating subjects.
 * [OpenVideoAnnotation] (http://openvideoannotation.org/) - service for video annotations.
+* [edX platform] (http://www.equtek.com/clients/edX/annotation/) - Annotation tools for teaching and learning.
 
 ## Contributors
 
