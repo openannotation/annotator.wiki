@@ -38,11 +38,10 @@ http://docs.annotatorjs.org/.
  - [MIT Annotation Data Store](https://github.com/hyperstudio/MIT-Annotation-Data-Store) - An annotator-compatible data store written in Node.js + Express.js + MongoDB. Extended by @rsimon to accommodate the [Annotorious image annotation plug-in](http://annotorious.github.com/plug-outs/okfn-annotator.html).
  - [annotator store nodejs](https://github.com/albertjuhe/annotator_nodejs_store) - Universitat Oberta de Catalunya - An annotator aplication with a nodejs, express.js, socket.io and back store in MySQL. Contains panel annotator plug-in (https://github.com/albertjuhe/annotator_view) and a new categorization plug-in.
  - [annotator-couchapp](https://github.com/hypothesis/annotator-couchapp) - [Apache CouchDB](http://couchdb.apache.org/) and/or [Cloudant](http://cloudant.com/)-based Storage implementation.
- - **DEPRECATED** [annotator-store-flask](https://github.com/nickstenning/annotator-store-flask/) - older and very simple store based on Python, Flask and Elixir/SQLite.
-
+-  [eXanore](https://github.com/bwbohl/eXanore) - an eXist-db library implementing the Annotator Storage API
+   
 ## Who's Using It
 
-* [Open Shakespeare](http://openshakespeare.org/) for making community-created critical editions of Shakespeare's works - see, for example, [Annotated Hamlet on Open Shakespeare](http://openshakespeare.org/work/hamlet)
 * [Siyavula](http://projects.siyavula.com/) - for annotating textbooks
 * [Hypothes.is](http://hypothes.is/)
 * [PaperGrader.org](http://papergrader.org/) - for annotating and grading academic papers
