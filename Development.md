@@ -1,1 +1,1 @@
-Please see the [README](https://github.com/okfn/annotator#readme) for the most up-to-date instructions for developers.
+Please see the [README](https://github.com/openannotation/annotator#readme) for the most up-to-date instructions for developers.
