@@ -1,4 +1,4 @@
 The Annotator documentation has moved. You can now find the documentation that
 was on this page at the following address:
 
-> http://docs.annotatorjs.org/en/latest/authentication.html
+> http://docs.annotatorjs.org/en/v1.2.x/authentication.html
