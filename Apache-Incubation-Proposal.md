@@ -1,0 +1,256 @@
+This is an **in progress** potential proposal to the [Apache Software Foundation Incubator](http://incubator.apache.org/) which would start the process of Annotator becoming (after the incubation process is complete) a top-level Apache project.
+
+We are currently discussion the if/when/how's of this proposal on the [mailing list](https://lists.okfn.org/pipermail/annotator-dev/)
+
+---
+
+Based on the Apache Incubator [Proposal Template](http://incubator.apache.org/guides/proposal.html#proposal-template). Block quotes are descriptions of the section pulled from the proposal template.
+
+#### Abstract
+> A short descriptive summary of the project. A short paragraph, ideally one sentence in length.
+
+Annotator is a JavaScript library which easily adds annotation funcationlity to any web page.
+
+#### Proposal
+> A lengthier description of the proposal.
+
+The Annotator community seeks to build a foundational set of libraries under a liberal license providing the pieces necessary for developers to add annotation to their projects.
+
+#### Background
+> Provides context for those unfamiliar with the problem space and history.
+
+Annotator was originally created by Open Knowledge (formerly The Open Knowledge Foundation) to provide annotation over works by Shakespeare. Since that time a community of developers has grown up from various entities including The Hypothesis Project and MIT.
+
+#### Rationale
+
+> Explains why this project needs to exist and why should it be adopted by Apache.
+
+Annotation and commenting is often implemented in projects in ad hoc ways with developers often re-solving problems well known to the Annotator community. The Annotator community works to provide knowledge and code to help developers more quickly implement or improve annotation within their projects.
+
+We believe bringing Annotator and our community into the Apache Software Foundation will allow for wider recognition of the annotation problem space, help more developers find their way to solving this shared problem, and increase the use of commonly shared code within a wider range of projects.
+
+#### Initial Goals
+
+* relicense Annotator under the Apache License 2.0
+  * Annotator is currently licensed under a combination of the MIT & GPL
+  * work is in progress to reach out to existing copyright holders to begin the migration to the Apache License 2.0
+* finalize the release of Annotator 2.0
+  * Annotator 2.0 is currently in alpha
+* consolidate (where possible) a number of community add-ons, annotation storage provider projects, and features under the pervue of a single though diverse community of contributors
+
+#### Current Status
+
+##### Meritocracy
+> Apache is a meritocracy.
+
+The project is in transition from a primarily BDFL-based model to one with a more diverse set of committers. There are 36 total known commiters with 3 commiters having done the bulk of the coding and decision making, and 2 of those commiters acting as project leadership.
+
+##### Community
+>  Apache is interested only in communities. 
+
+Community calls are being done ever 3-6 months with reports of the calls outcome being posted to the mailing list and the annotatorjs.org website.
+
+Most activity within the project happens on the mailing list. There is also a relatively inactive #annotator channel on irc.freenode.net. The website is primarily for promotion and includes promotion of community plugins and showcases projects using Annotator. Documentation is published on readthedocs.org and linked to from the website.
+
+##### Core Developers
+> Apache is composed of individuals.
+
+
+The 3 primary commiters to the project are Nick Stenning and Randall Leeds of The Hypothesis Project as well as Aron Carroll of Dropbox, Inc. Nick Stenning is the original creator of Annotator. Randall Leeds is an Apache CouchDB committer.
+
+Other currently active code contributors and/or community members include:
+
+ * Andrew Magliozzi of FinalsClub.org
+   * Andrew drives the scheduling of community calls, is active on the mailing list, and encourages progress within the project and community
+ * Benjamin Young of The Hypothesis Project
+   * an Apache CouchDB commiter
+   * serves as advocate for annotation for both The Hypothesis Project and Anntator
+
+Other commiters have contributed significant amounts of code, content, or issues and discussions, but are currently (in the last 3-6 months) less active on the project.
+
+A full list of contributors can be seen here:
+https://github.com/openannotation/annotator/graphs/contributors
+
+##### Alignment
+> Describe why Apache is a good match for the proposal.
+
+The Annotator community believes that the Apache Software Foundation promotes and enforces the sort of community that will best serve the future of the project. It is also believe that Annotator can serve the ASF by providing its tools to bring annotation into various Apache projects and eventually to the apache.org site, project documentation, and other tools within the ASF.
+
+The priority is on increasing community involvement, defining--via the Apache Way--how we will code and collaborate going forward, and upon creating the best possibile annotation solution born out of that collaboration.
+
+#### Known Risks
+> An exercise in self-knowledge. Risks don't mean that a project is unacceptable. If they are recognized and noted then they can be addressed during incubation.
+
+##### Orphaned products
+> A public commitment to future development.
+
+The majority of the core commiters are from The Hypothesis Project which uses an earlier version of Annotator within it's annotation web service and BSD-licensed `h` annotation software. Hypothesis is a leader in the web annotation service space with activities in the W3C Annotation Working Group and various partners exploring implementating annotation within their projects.
+
+However, the reliance of the community on a single, primary contributing organization is both a concern of the community and of The Hypothesis Project--who's goal is to bring annotation back to the Web, not merely to increase use of its service or software.
+
+As such, the Annotator project has begun the process of becoming an Apache project to establish a development and community process that encourages diversity and cross-organization collaboration.
+
+##### Inexperience with Open Source
+
+Annotator was established as an Open Source project in 2011 with it's first, v0.0.1 release being made on January 1st of that year:
+https://github.com/openannotation/annotator/releases/tag/v0.0.1
+
+The project has continued since that time as an open source project developed on GitHub. The community has grown in diversity since that time and was moved into a separate "openannotation" GitHub organization (from the original "okfn" GitHub organization) in 2014 in an effort to increase community involvement and diversity.
+
+Each of the core committers have worked on and created open source software for themselves or various organizations for the greater than 5 years.
+
+##### Homogenous Developers
+> Healthy projects need a mix of developers. Open development requires a commitment to encouraging a diverse mixture. This includes the art of working as part of a geographically scattered group in a distributed environment.
+
+Currently, the active core contributors are all from a single organization, The Hypothesis Project--a non-profit who's charter is to build open source annotation software.
+
+Active community members as well as plugin and compatible annotation storage system builders are from a much more diverse range of organizations and individuals.
+
+The Annotator community is seeking to deversify the core group of committers to more accurately reflect the diversity of the community and those using Annotator within their projects.
+
+Geographically, the Annotator community is widely distributed from Germany, Hungary, the East and West coasts of the US, and Australia.
+
+##### Reliance on Salaried Developers
+> A project dominated by salaried developers who are interested in the code only whilst they are employed to do so risks its long term health.
+
+The contributors to Annotator project from The Hypothesis Project do include Annotator contributions as part of their work for Hypothesis. However, their contributions are not solely directed by the needs of The Hypothesis Project, and often include code and community time done on the personal time of the developers.
+
+However, this is still considered a risk and the community is actively pursuing increased participation from non-Hypotheis Project employees.
+
+##### Relationships with Other Apache Projects
+> Apache projects should be open to collaboration with other open source projects both within Apache and without. Candidates should be willing to reach outside their own little bubbles.
+
+The Annotator community also provides an annotation storage system ("annotator-store") built upon ElasticSearch. There are compatible implementations of that API built on various storage systems (including Apache CouchDB), and the community would encourage the creation of other compatible storage systems built upon other Apache storage projects.
+
+Additionally, Annotator is a JavaScript library which could serve any of the various CMS projects within Apache.
+
+The roadmap for Annotator also includes compatibility with the Web Annotation Data Model--which is an RDF-based conceputal model for annotation with a JSON-LD-based serialization. The growing number of RDF-focused Apache projects could take advantage of and contribute to the creation of these features.
+
+Lastly, Apache UIMA can currently generates Open Annotation Data Model annotations as an output of it's Natural Language Processing system. These annotations could be provided to Annotator (via plugins or a storage provider) and displayed via the Annotator UI--which could further leverage user interaction with those NLP-based annotation (such as confirmation, rejection, or modification of the annotations made by Apache UIMA's NLP process).
+
+##### A Excessive Fascination with the Apache Brand
+> Concerns have been raised in the past that some projects appear to have been proposed just to generate positive publicity for the proposers. This is the right place to convince everyone that is not the case.
+
+The Annotator community acknolwedges the value and recognition that the Apache brand would bring to the Annotator project. However, the primary interest is in the community building process that the Apache Software Foundation provides.
+
+We do hope that "Apache Annotator" would increase the recognition of and contribution to the Annotator project. However, use of Annotator has continued to grow over the last several years with increased recognition from various other projects, products, and services.
+
+Integrating those developers into the Annotator community and adding them as contributors is seen as a higher priority then increasing awareness through branding.
+
+#### Documentation
+> References to further reading material.
+
+Website:
+ * http://annotatorjs.org/
+
+Documentation:
+ * http://docs.annotatorjs.org/en/v1.2.x/
+ * http://docs.annotatorjs.org/en/latest/
+
+Mailing List:
+ * https://lists.okfn.org/pipermail/annotator-dev/
+
+Code:
+ * http://github.com/openannotation/annotator
+ * http://github.com/openannotation/annotator-store
+
+Plugin index:
+ * http://annotatorjs.org/plugins/index.html
+
+#### Initial Source
+> Describes the origin of the proposed code base. If the initial code arrives from more than one source, this is the right place to outline the different histories.
+
+The original Annotator code base was created by Nick Stenning while at the Open Knowledge Foundation. The code has been in development since before 2011 with the first public release (v0.0.1) happening on January 1st, 2011 on GitHub.
+
+The example annotation storage system (which works with Annotator's stock Store plugin) had it's first release in February 21, 2011 and was originally built for Apache CouchDB. The contributor list of annotator-store is similar, but the license is simply the MIT (rather than MIT & GPL). The stated copyright is 2010-2012 Open Knowledge Foundation.
+
+#### Source and Intellectual Property Submission Plan
+> Complex proposals (typically involving multiple code bases) may find it useful to draw up an initial plan for the submission of the code here. Demonstrate that the proposal is practical.
+
+The Annotator community is beginning the process of switching to the Apache License 2.0 from the MIT & GPL dual-license. The result will be a clearer license scenario and a stated copyright owner of "The Annotator Community"--currently, the copyright owner is unstated, so the contributions are believe to be "in kind" and the copyright owned by the various contributors.
+
+The annotator-store project is under a clearer, single BSD license. The copyright holder is stated to be the Open Knowledge Foundation with the years 2010-2012. The intent is to move this to the same Apache License 2.0 with the copyright declaration being "The Annotator Community."
+
+The process of collecting relicensing permission from known contributors is underway via the mailing list and GitHub issues--using a model similar to Twitter's when it relicensed Bootstrap.
+
+The Annotator community is hoping to clarify this further through the Apache incubation process.
+
+#### External Dependencies
+
+Annotator depends on the following JavaScript modules from NPM:
+
+ * backbone-extend-standalone - MIT
+ * browserify-shim - MIT
+ * clean-css - MIT
+ * enhance-css - MIT
+ * es6-promise - MIT
+ * insert-css - MIT
+ * jquery - MIT
+ * through - MIT / Apache License 2.0
+ * xpath-range - MIT + GPL-3.0+ Dual License
+
+annotator-store depends on the following Python modules:
+
+ * elasticsearch - Apache License 2.0
+ * PyJWT - MIT
+ * iso8601 - MIT
+ * six - MIT
+
+#### Required Resources
+
+##### Mailing Lists
+
+ * private@annotator.incubator.apache.org
+ * dev@annotator.incubator.apache.org
+ * commits@annotator.incubator.apache.org
+
+Note: the Annotator community currently uses a single list hosted by Open Knowledge at:
+https://lists.okfn.org/mailman/listinfo/annotator-dev
+
+##### Git Repository
+
+ * https://git-wip-us.apache.org/repos/asf/incubator-annotator.git
+
+Note: the Annotator community hosts its code on GitHub as part of the "openannotation" organization:
+
+ * http://github.com/openannotation/annotator
+ * http://github.com/openannotation/annotator-store
+
+##### Issue Tracking
+
+The Annotator community would prefer to continue using GitHub Issues if that is a possibility.
+
+##### Other Resources
+
+ * static website hosting for annotatorjs.org
+
+#### Initial Commiters
+
+ * Nick Stenning (nick@whiteink.com)
+ * Randall Leeds (tilgovi@apache.org)
+ * Aron Carroll (hello@aroncarroll.com)
+ * Andrew Magliozzi (andrew10961@gmail.com)
+ * Benjamin Young (bigbluehat@apache.org)
+
+#### Affiliations
+
+Nick Stenning, Randall Leeds, and Benjamin Young are currently employees of The Hypothesis Project.
+
+Aron Carroll currently an employee of Dropbox, Inc.
+
+Andrew Magliozzi currently an employee of FinalsClub.org
+
+#### Sponsors
+
+##### Champion
+
+TBD
+
+##### Nominated Mentors
+
+TBD
+
+##### Sponsoring Entity
+> The Sponsor is the organizational unit within Apache taking responsibility for this proposal. The sponsoring entity can be: the Apache Board, the Incubator, another Apache project
+
+The Incubator
