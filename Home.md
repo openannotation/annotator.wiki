@@ -25,6 +25,7 @@ http://docs.annotatorjs.org/.
  - [tags-annotator](https://github.com/lduarte1991/tags-annotator) - Allows you to set pre-determined tags with color differentiators as well as let the users input their own personal tags in a tokenized way.
  - [Panel Viewer Plugin](https://github.com/albertjuhe/annotator_view) - Universitat Oberta de Catalunya - Allows you to view the annotations in a panel in the right side. You can delete, expand, collapse the panel and find annotations.
  - [OpenVideoAnnotation](https://github.com/CtrHellenicStudies/OpenVideoAnnotation) - plugin to create annotations in video-js using annotator. Project in: [openvideoannotation.org](http://openvideoannotation.org/)
+ - [Annotator Validation Plugin](https://github.com/mwasiluk/annotator-validation-plugin) - plugin to validate annotations in editor
 
 ### Backend stores
 
