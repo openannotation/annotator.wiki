@@ -249,19 +249,21 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
 
 #### Initial Commiters
 
- * Nick Stenning (nick@whiteink.com)
- * Randall Leeds (tilgovi@apache.org)
- * Aron Carroll (hello@aroncarroll.com)
- * Andrew Magliozzi (andrew10961@gmail.com)
- * Benjamin Young (bigbluehat@apache.org)
+ * Nick Stenning <nick@whiteink.com>
+ * Randall Leeds <tilgovi@apache.org>
+ * Benjamin Young <bigbluehat@apache.org>
+ * Oliver Sauter <oli@worldbrain.io>
+ * Andrew Magliozzi <andrew10961@gmail.com>
+ * Aron Carroll <hello@aroncarroll.com>
 
 #### Affiliations
 
-Nick Stenning, Randall Leeds, and Benjamin Young are currently employees of The Hypothesis Project.
-
-Aron Carroll currently an employee of Dropbox, Inc.
-
-Andrew Magliozzi currently an employee of FinalsClub.org
+ * Nick Stenning of The Hypothes.is Project
+ * Randall Leeds of Medal
+ * Benjamin Young of Wiley
+ * Oliver Sauter of WorldBrain.io
+ * Aron Carroll of Dropbox, Inc.
+ * Andrew Magliozzi of AdmitHub.com
 
 #### Sponsors
 
