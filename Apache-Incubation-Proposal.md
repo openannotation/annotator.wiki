@@ -9,7 +9,7 @@ Based on the Apache Incubator [Proposal Template](http://incubator.apache.org/gu
 #### Abstract
 > A short descriptive summary of the project. A short paragraph, ideally one sentence in length.
 
-Annotator is a JavaScript library which easily adds annotation funcationlity to any web page.
+Annotation enabling code for browsers, servers, and humans.
 
 #### Proposal
 > A lengthier description of the proposal.
@@ -19,64 +19,77 @@ The Annotator community seeks to build a foundational set of libraries under a l
 #### Background
 > Provides context for those unfamiliar with the problem space and history.
 
-Annotator was originally created by Open Knowledge (formerly The Open Knowledge Foundation) to provide annotation over works by Shakespeare. Since that time a community of developers has grown up from various entities including The Hypothesis Project and MIT.
+Annotator.js was originally created by Open Knowledge (formerly The Open Knowledge Foundation) to provide annotation over works by Shakespeare. Since that time, Annotator has found its way into a wide range of browser-based annotation systems such as Hypothes.is, LacunaStories.com, and various academic, publishing, and scientific research projects.
+
+Sadly, this increased usage has primarily happened in forks of the main code or through copy-left licensed plugins that prevent their use by many community members.
+
+However, the community remains interested in combined collaboration and interested in a foundational future for annotation--both in browsers as well as servers and desktop/mobile applications.
 
 #### Rationale
 
 > Explains why this project needs to exist and why should it be adopted by Apache.
 
-Annotation and commenting is often implemented in projects in ad hoc ways with developers often re-solving problems well known to the Annotator community. The Annotator community works to provide knowledge and code to help developers more quickly implement or improve annotation within their projects.
+Annotation is often implemented in projects in ad hoc ways with developers often re-solving problems well known to the Annotator community. The Annotator community works to provide knowledge and code to help developers more quickly implement or improve annotation within their projects.
 
-We believe bringing Annotator and our community into the Apache Software Foundation will allow for wider recognition of the annotation problem space, help more developers find their way to solving this shared problem, and increase the use of commonly shared code within a wider range of projects.
+We believe bringing the Annotator community into the Apache Software Foundation will allow for wider recognition of the annotation problem space, help more developers find their way to solving this shared problem, provide increased cohesion for our own somewhat fractured community, and increase the use of commonly shared code within a wide range of projects.
 
 #### Initial Goals
 
-* relicense Annotator under the Apache License 2.0
+* create a collaborative space for the existing Annotator contributors and community
+* further ignite interest and activity around annotation
+* build foundational libraries for annotation
+* implement code to support the Web Annotation Data Model, Protocol, and other annotation related specifications
+* potentially re-license Annotator under the Apache License 2.0
   * Annotator is currently licensed under a combination of the MIT & GPL
-  * work is in progress to reach out to existing copyright holders to begin the migration to the Apache License 2.0
-* finalize the release of Annotator 2.0
-  * Annotator 2.0 is currently in alpha
-* consolidate (where possible) a number of community add-ons, annotation storage provider projects, and features under the pervue of a single though diverse community of contributors
+* consolidate (where possible) community activity around building add-ons, annotation storage providers, and use-case specific feature sets
+* grow interest and activity in annotation
 
 #### Current Status
 
 ##### Meritocracy
 > Apache is a meritocracy.
 
-The project is in transition from a primarily BDFL-based model to one with a more diverse set of committers. There are 36 total known commiters with 3 commiters having done the bulk of the coding and decision making, and 2 of those commiters acting as project leadership.
+The project is in transition from a primarily BDFL-based model to one with a more diverse set of committers. There are 36 total known commiters to Annotator. 3 commiters having done the bulk of the coding and decision making. 2 of those commiters acting as project leadership.
+
+However, the community is much larger and more diverse when the various forks and plugin authors are considered.
+
+We intend to invite and include participants from a wide array of annotation problem spaces to collaborate in this new shared space.
 
 ##### Community
 >  Apache is interested only in communities. 
 
-Community calls are being done ever 3-6 months with reports of the calls outcome being posted to the mailing list and the annotatorjs.org website.
+Community calls had been being done every 3-6 months with reports of the calls outcome being posted to the mailing list and the annotatorjs.org website.
 
 Most activity within the project happens on the mailing list. There is also a relatively inactive #annotator channel on irc.freenode.net. The website is primarily for promotion and includes promotion of community plugins and showcases projects using Annotator. Documentation is published on readthedocs.org and linked to from the website.
+
+There are many Annotator and W3C Annotation Data Model related projects found on GitHub. Our objective would be to invite these communities to join this collaborative community with the hope of greater stability and community longevity.
 
 ##### Core Developers
 > Apache is composed of individuals.
 
+The 3 primary committers to the project are Nick Stenning of The Hypothesis Project, Randal Leeds of Medal, and Aron Carroll of Dropbox, Inc. Nick Stenning is the original creator of Annotator. Randall Leeds is an Apache CouchDB committer. Aron has been a frequent contributor. All three have been members of The Hypothes.is Project in past years.
 
-The 3 primary commiters to the project are Nick Stenning and Randall Leeds of The Hypothesis Project as well as Aron Carroll of Dropbox, Inc. Nick Stenning is the original creator of Annotator. Randall Leeds is an Apache CouchDB committer.
-
-Other currently active code contributors and/or community members include:
+Other currently active community members include:
 
  * Andrew Magliozzi of FinalsClub.org
    * Andrew drives the scheduling of community calls, is active on the mailing list, and encourages progress within the project and community
- * Benjamin Young of The Hypothesis Project
+ * Benjamin Young of Wiley (also formerly of The Hypothes.is Project)
    * an Apache CouchDB commiter
-   * serves as advocate for annotation for both The Hypothesis Project and Anntator
+   * co-editor of the Web Annotation Data Model
+ * Oliver Sauter of WordBrain
+   * active advocate for Annotator and the growth of the annotation community
 
-Other commiters have contributed significant amounts of code, content, or issues and discussions, but are currently (in the last 3-6 months) less active on the project.
+Other committers have contributed significant amounts of code, content, or issues and discussions, but are currently (in the last 3-6 months) less active on the project. However, at recent annotation related conferences the scale of the plugin, fork, and ancillary project activity was shown to be much higher than what was apparent from activity on the main Annotator mailing list--in part due to community fracturing...something we hope to fix with joining the ASF.
 
-A full list of contributors can be seen here:
+A full list of Annotator contributors can be seen here:
 https://github.com/openannotation/annotator/graphs/contributors
 
 ##### Alignment
 > Describe why Apache is a good match for the proposal.
 
-The Annotator community believes that the Apache Software Foundation promotes and enforces the sort of community that will best serve the future of the project. It is also believe that Annotator can serve the ASF by providing its tools to bring annotation into various Apache projects and eventually to the apache.org site, project documentation, and other tools within the ASF.
+The Annotator community believes that the Apache Software Foundation promotes and enforces the sort of community that will best serve the future of the project. It is also believed that Annotator can serve the ASF by providing its tools to bring annotation into various Apache projects and eventually to the apache.org site, project documentation, and other tools within the ASF.
 
-The priority is on increasing community involvement, defining--via the Apache Way--how we will code and collaborate going forward, and upon creating the best possibile annotation solution born out of that collaboration.
+The priority is on increasing community involvement, defining--via the Apache Way--how we will code and collaborate going forward, and upon creating the best possible annotation solution born out of that collaboration.
 
 #### Known Risks
 > An exercise in self-knowledge. Risks don't mean that a project is unacceptable. If they are recognized and noted then they can be addressed during incubation.
@@ -84,7 +97,7 @@ The priority is on increasing community involvement, defining--via the Apache Wa
 ##### Orphaned products
 > A public commitment to future development.
 
-The majority of the core commiters are from The Hypothesis Project which uses an earlier version of Annotator within it's annotation web service and BSD-licensed `h` annotation software. Hypothesis is a leader in the web annotation service space with activities in the W3C Annotation Working Group and various partners exploring implementating annotation within their projects.
+The majority of the core committers are from The Hypothesis Project which uses an earlier version of Annotator within it's annotation web service and BSD-licensed `h` annotation software. Hypothesis is a leader in the web annotation service space with activities in the W3C Annotation Working Group and various partners exploring implementating annotation within their projects.
 
 However, the reliance of the community on a single, primary contributing organization is both a concern of the community and of The Hypothesis Project--who's goal is to bring annotation back to the Web, not merely to increase use of its service or software.
 
