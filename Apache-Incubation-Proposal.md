@@ -219,13 +219,17 @@ annotator-store depends on the following Python modules:
  * iso8601 - MIT
  * six - MIT
 
+MongoServer (a Web Annotation Platform implementation) as well as Randall Leeds `dom-anchor-*` libraries all have various dependencies...
+
+* [ ] **TODO: list dependencies.**
+
 #### Required Resources
 
 ##### Mailing Lists
 
- * private@annotator.incubator.apache.org
- * dev@annotator.incubator.apache.org
- * commits@annotator.incubator.apache.org
+ * private@
+ * dev@
+ * commits@
 
 Note: the Annotator community currently uses a single list hosted by Open Knowledge at:
 https://lists.okfn.org/mailman/listinfo/annotator-dev
@@ -234,10 +238,14 @@ https://lists.okfn.org/mailman/listinfo/annotator-dev
 
  * https://git-wip-us.apache.org/repos/asf/incubator-annotator.git
 
-Note: the Annotator community hosts its code on GitHub as part of the "openannotation" organization:
+Note: the Annotator community hosts its code on GitHub as part of the "openannotation" organization. Randall Leeds also uses GitHub for his `dom-anchor-*` libraries as does Rob Sanderson for his Web Annotation Protocol implementation. These are all potential code inputs to be considered for reuse or continuation by this community.
 
  * http://github.com/openannotation/annotator
  * http://github.com/openannotation/annotator-store
+ * https://github.com/azaroth42/MangoServer
+ * https://github.com/tilgovi/dom-anchor-text-quote
+ * https://github.com/tilgovi/dom-anchor-text-position
+ * https://github.com/tilgovi/dom-anchor-fragment
 
 ##### Issue Tracking
 
