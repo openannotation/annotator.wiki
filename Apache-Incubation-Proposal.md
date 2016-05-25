@@ -190,13 +190,17 @@ Additionally, there is a growing list of forks, plugins, and related tooling cre
 #### Source and Intellectual Property Submission Plan
 > Complex proposals (typically involving multiple code bases) may find it useful to draw up an initial plan for the submission of the code here. Demonstrate that the proposal is practical.
 
-The Annotator community is beginning the process of switching to the Apache License 2.0 from the MIT & GPL dual-license. The result will be a clearer license scenario and a stated copyright owner of "The Annotator Community"--currently, the copyright owner is unstated, so the contributions are believe to be "in kind" and the copyright owned by the various contributors.
+Our primary goal is to aggregate communities that center around annotation. We intend to focus our initial work on a JavaScript-based library built from Randall Leeds `dom-anchor-*` libraries (single owner copyright; MIT licensed) and potentially reusing code from Annotator (mixed owner copyright; MIT & GPL dual-licensed).
 
-The annotator-store project is under a clearer, single BSD license. The copyright holder is stated to be the Open Knowledge Foundation with the years 2010-2012. The intent is to move this to the same Apache License 2.0 with the copyright declaration being "The Annotator Community."
+The Annotator community has a stated copyright owner of "The Annotator Community." All contributions are believed to have been made "in kind" and the copyright owned by the various contributors. The three primary committers have stated a willingness to donate their contributions to the Apache Software Foundation and the minimal parts with copyright owned by others will likely be rewritten. Though we also hope to engage these individuals to join the combined efforts being made at the ASF.
 
-The process of collecting relicensing permission from known contributors is underway via the mailing list and GitHub issues--using a model similar to Twitter's when it relicensed Bootstrap.
+The `annotator-store` project is under a clearer, single BSD license. The copyright holder is stated to be the Open Knowledge Foundation with the years 2010-2012. It is likely that this code will only be used for reference or via library inclusion and not directly developed upon within the ASF.
 
-The Annotator community is hoping to clarify this further through the Apache incubation process.
+An earlier process was undertaken to collect re-licensing permission from known contributors via the existing mailing list and GitHub issues--using a model similar to Twitter's when it relicensed Bootstrap. General agreement was reached, but no decisive actions were taken as many contributors of smaller amounts of code were no longer reachable.
+
+We hope to engage the various plugin and fork authors along with similar annotation projects to engage future work under a shared license and developed within The Apache Way. The contribution of specific code to this project or its future deliverables will be handled individually by the community over the course of the project.
+
+One core goal of bringing the community to the ASF is to avoid this confused licensing situation in the future.
 
 #### External Dependencies
 
@@ -219,9 +223,18 @@ annotator-store depends on the following Python modules:
  * iso8601 - MIT
  * six - MIT
 
-MongoServer (a Web Annotation Platform implementation) as well as Randall Leeds `dom-anchor-*` libraries all have various dependencies...
+MongoServer (a Web Annotation Platform implementation) is a single owner project currently licensed under the Apache License 2.0.
 
-* [ ] **TODO: list dependencies.**
+Randall Leeds `dom-anchor-*` libraries are all licensed under the MIT and include these dependencies:
+
+ * dom-anchor-fragment - MIT
+   * no dependencies
+ * dom-anchor-text-position - MIT
+   * node-iterator-shim - MIT
+   * dom-seek - MIT
+ * dom-anchor-text-quote - MIT
+   * dom-anchor-text-position - MIT
+   * diff-match-patch - Apache License 2.0
 
 #### Required Resources
 
