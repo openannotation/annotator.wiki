@@ -276,6 +276,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Oliver Sauter <oli@worldbrain.io>
  * Andrew Magliozzi <andrew10961@gmail.com>
  * Aron Carroll <hello@aroncarroll.com>
+ * Mariano Giagante <mariano.giagante@gmail.com>
 
 #### Affiliations
 
@@ -285,6 +286,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Oliver Sauter of WorldBrain.io
  * Aron Carroll of Dropbox, Inc.
  * Andrew Magliozzi of AdmitHub.com
+ * Mariano Giagante of WorldBrain.io
 
 #### Sponsors
 
