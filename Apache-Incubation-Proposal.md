@@ -67,7 +67,7 @@ There are many Annotator and W3C Annotation Data Model related projects found on
 ##### Core Developers
 > Apache is composed of individuals.
 
-The 3 primary committers to the project are Nick Stenning of The Hypothesis Project, Randal Leeds of Medal, and Aron Carroll of Dropbox, Inc. Nick Stenning is the original creator of Annotator. Randall Leeds is an Apache CouchDB committer. Aron has been a frequent contributor. All three have been members of The Hypothes.is Project in past years.
+The 3 primary committers to the project are Nick Stenning of The Hypothesis Project, Randall Leeds of Medal, and Aron Carroll of Dropbox, Inc. Nick Stenning is the original creator of Annotator. Randall Leeds is an Apache CouchDB committer. Aron has been a frequent contributor. All three have been members of The Hypothes.is Project in past years.
 
 Other currently active community members include:
 
@@ -271,7 +271,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
 #### Initial Commiters
 
  * Nick Stenning <nick@whiteink.com>
- * Randall Leeds <tilgovi@apache.org>
+ * Randall Leeds <randall@apache.org>
  * Benjamin Young <bigbluehat@apache.org>
  * Oliver Sauter <oli@worldbrain.io>
  * Andrew Magliozzi <andrew10961@gmail.com>
