@@ -277,6 +277,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Andrew Magliozzi <andrew10961@gmail.com>
  * Aron Carroll <hello@aroncarroll.com>
  * Mariano Giagante <mariano.giagante@gmail.com>
+ * Luke Murphy <lukewm@riseup.net>
 
 #### Affiliations
 
@@ -287,6 +288,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Aron Carroll of Dropbox, Inc.
  * Andrew Magliozzi of AdmitHub.com
  * Mariano Giagante of WorldBrain.io
+ * Luke Murphy of WorldBrain.io
 
 #### Sponsors
 
