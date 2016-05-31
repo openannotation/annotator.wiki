@@ -296,6 +296,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Mariano Giagante of WorldBrain.io
  * Luke Murphy of WorldBrain.io
  * T B Dinesh of Janastu.org
+ * Rob Sanderson of J. Paul Getty Trust
 
 #### Sponsors
 
