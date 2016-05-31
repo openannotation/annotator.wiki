@@ -278,6 +278,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Aron Carroll <hello@aroncarroll.com>
  * Mariano Giagante <mariano.giagante@gmail.com>
  * Luke Murphy <lukewm@riseup.net>
+ * T B Dinesh <dinesh@janastu.org>
 
 #### Affiliations
 
@@ -289,6 +290,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Andrew Magliozzi of AdmitHub.com
  * Mariano Giagante of WorldBrain.io
  * Luke Murphy of WorldBrain.io
+ * T B Dinesh of Janastu.org
 
 #### Sponsors
 
