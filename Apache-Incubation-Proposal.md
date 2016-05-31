@@ -284,6 +284,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Luke Murphy <lukewm@riseup.net>
  * T B Dinesh <dinesh@janastu.org>
  * Rob Sanderson <azaroth42@gmail.com>
+ * Rebecca Sutton Koeser <rlskoeser@gmail.com>
 
 #### Affiliations
 
@@ -297,6 +298,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Luke Murphy of WorldBrain.io
  * T B Dinesh of Janastu.org
  * Rob Sanderson of J. Paul Getty Trust
+ * Rebecca Sutton Koeser of Emory University Library & IT Services, Emory University
 
 #### Sponsors
 
