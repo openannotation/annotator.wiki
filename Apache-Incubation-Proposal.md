@@ -283,6 +283,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Mariano Giagante <mariano.giagante@gmail.com>
  * Luke Murphy <lukewm@riseup.net>
  * T B Dinesh <dinesh@janastu.org>
+ * Rob Sanderson <azaroth42@gmail.com>
 
 #### Affiliations
 
