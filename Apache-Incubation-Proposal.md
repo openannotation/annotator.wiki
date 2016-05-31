@@ -286,6 +286,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Rob Sanderson <azaroth42@gmail.com>
  * Rebecca Sutton Koeser <rlskoeser@gmail.com>
  * Robert Casties <casties@mpiwg-berlin.mpg.de>
+ * Amanda Visconti <amandavisconti@gmail.com>
 
 #### Affiliations
 
@@ -301,6 +302,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Rob Sanderson of J. Paul Getty Trust
  * Rebecca Sutton Koeser of Emory University Library & IT Services, Emory University
  * Robert Casties of Max Planck Institute for the History of Science
+ * Amanda Visconti of Purdue University
 
 #### Sponsors
 
