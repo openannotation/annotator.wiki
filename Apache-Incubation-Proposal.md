@@ -285,6 +285,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * T B Dinesh <dinesh@janastu.org>
  * Rob Sanderson <azaroth42@gmail.com>
  * Rebecca Sutton Koeser <rlskoeser@gmail.com>
+ * Robert Casties <casties@mpiwg-berlin.mpg.de>
 
 #### Affiliations
 
@@ -299,6 +300,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * T B Dinesh of Janastu.org
  * Rob Sanderson of J. Paul Getty Trust
  * Rebecca Sutton Koeser of Emory University Library & IT Services, Emory University
+ * Robert Casties of Max Planck Institute for the History of Science
 
 #### Sponsors
 
