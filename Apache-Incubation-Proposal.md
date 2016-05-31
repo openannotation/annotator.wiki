@@ -294,7 +294,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
 
 ##### Champion
 
-TBD
+[Daniel Gruno](http://people.apache.org/phonebook.html?uid=humbedooh) aka `humbedooh`
 
 ##### Nominated Mentors
 
