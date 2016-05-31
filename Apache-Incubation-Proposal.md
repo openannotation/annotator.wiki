@@ -1,6 +1,10 @@
 This is an **in progress** potential proposal to the [Apache Software Foundation Incubator](http://incubator.apache.org/) which would start the process of Annotator becoming (after the incubation process is complete) a top-level Apache project.
 
-We are currently discussion the if/when/how's of this proposal on the [mailing list](https://lists.okfn.org/pipermail/annotator-dev/)
+We are [currently discussing](https://lists.okfn.org/pipermail/annotator-dev/2016-May/001615.html) this draft on the [annotator-dev@ mailing list](https://lists.okfn.org/pipermail/annotator-dev/).
+
+Additionally, we've [submitted this draft](http://mail-archives.apache.org/mod_mbox/incubator-general/201605.mbox/%3CCY1PR0601MB1643A5AE6ED5C54BE3EB2055B2460%40CY1PR0601MB1643.namprd06.prod.outlook.com%3E) to the ASF incubator list and [posted it to the Apache Incubator wiki](https://wiki.apache.org/incubator/AnnotatorProposal)--which should now be considered the *canonical* version (which will be updated from this one as/when needed...i.e. prior to final voting).
+
+If you have existing Annotator related code, and would like to join this proposed project, please post and introduction to the [annotator-dev@ list](https://lists.okfn.org/pipermail/annotator-dev/) highlighting what you've built and if you are willing to bring your code and/or expertise to the ASF (see: the Apache [iCLA](http://www.apache.org/licenses/icla.txt) and [CCLA](http://www.apache.org/licenses/cla-corporate.txt) for related legalese).
 
 ---
 
