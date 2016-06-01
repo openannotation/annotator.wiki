@@ -278,7 +278,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Randall Leeds <randall@apache.org>
  * Benjamin Young <bigbluehat@apache.org>
  * Oliver Sauter <oli@worldbrain.io>
- * Andrew Magliozzi <andrew10961@gmail.com>
+ * Andrew Magliozzi <andrew@finalsclub.org>
  * Aron Carroll <hello@aroncarroll.com>
  * Mariano Giagante <mariano.giagante@gmail.com>
  * Luke Murphy <lukewm@riseup.net>
