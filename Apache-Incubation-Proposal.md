@@ -287,6 +287,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Rebecca Sutton Koeser <rlskoeser@gmail.com>
  * Robert Casties <casties@mpiwg-berlin.mpg.de>
  * Amanda Visconti <amandavisconti@gmail.com>
+ * Nils Rethmeier <nrreth@gmail.com> 
 
 #### Affiliations
 
@@ -303,6 +304,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Rebecca Sutton Koeser of Emory University Library & IT Services, Emory University
  * Robert Casties of Max Planck Institute for the History of Science
  * Amanda Visconti of Purdue University
+ * Nils Rethmeier of WorldBrain.io, formerly Fraunhofer FOKUS
 
 #### Sponsors
 
