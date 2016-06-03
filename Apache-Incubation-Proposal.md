@@ -290,6 +290,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Nils Rethmeier <nrreth@gmail.com> 
  * Giulio Andreini <g.andreini@gmail.com>
  * Raffaele Masotti <raffaele.masotti@gmail.com>
+ * Andre Britenfeld <andre.breitenfeld@fu-berlin.de>
 
 #### Affiliations
 
