@@ -291,6 +291,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Giulio Andreini <g.andreini@gmail.com>
  * Raffaele Masotti <raffaele.masotti@gmail.com>
  * Andre Britenfeld <andre.breitenfeld@fu-berlin.de>
+ * Sergiu Gordea <sergiu.gordea@ait.ac.at>
 
 #### Affiliations
 
@@ -310,6 +311,7 @@ The Annotator community would prefer to continue using GitHub Issues if that is 
  * Nils Rethmeier of WorldBrain.io, formerly Fraunhofer FOKUS
  * Giulio Andreini of Pundit
  * Raffaele Masotti of Pundit 
+ * Sergiu Gordea of AIT - Austrian Institute of Technology GmbH
 
 #### Sponsors
 
