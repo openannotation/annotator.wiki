@@ -27,6 +27,8 @@ http://docs.annotatorjs.org/.
  - [OpenVideoAnnotation](https://github.com/CtrHellenicStudies/OpenVideoAnnotation) - plugin to create annotations in video-js using annotator. Project in: [openvideoannotation.org](http://openvideoannotation.org/)
  - [Annotator Validation Plugin](https://github.com/mwasiluk/annotator-validation-plugin) - plugin to validate annotations in editor
  - [Histogram](https://github.com/PoeticMediaLab/LacunaStories/blob/develop/sites/all/modules/custom/annotator/js/histogram.coffee) - Generates a histogram of annotation density in a document
+ - [Filters](https://github.com/PoeticMediaLab/LacunaStories/blob/develop/sites/all/modules/custom/annotator/js/filters.coffee) - Provides a way to filter annotations by different fields (e.g., author, category, tag, etc.)
+ - [CKEditor](https://github.com/PoeticMediaLab/LacunaStories/blob/develop/sites/all/modules/custom/annotator/js/richtext.coffee) - Embeds CKEditor as the text editor for annotations
 
 ### Backend stores
 
