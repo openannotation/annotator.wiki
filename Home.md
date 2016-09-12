@@ -51,6 +51,7 @@ http://docs.annotatorjs.org/.
 * [Universitat Oberta de Catalunya] (http://www.uoc.edu/) - for annotating subjects.
 * [OpenVideoAnnotation] (http://openvideoannotation.org/) - service for video annotations.
 * [edX platform] (http://www.equtek.com/clients/edX/annotation/) - Annotation tools for teaching and learning.
+* [Lacuna](http://www.lacunastories.com) - A social reading and annotation platform based on Drupal, developed by Stanford's Poetic Media Lab
 
 ## Contributors
 
