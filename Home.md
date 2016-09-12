@@ -26,6 +26,7 @@ http://docs.annotatorjs.org/.
  - [Panel Viewer Plugin](https://github.com/albertjuhe/annotator_view) - Universitat Oberta de Catalunya - Allows you to view the annotations in a panel in the right side. You can delete, expand, collapse the panel and find annotations.
  - [OpenVideoAnnotation](https://github.com/CtrHellenicStudies/OpenVideoAnnotation) - plugin to create annotations in video-js using annotator. Project in: [openvideoannotation.org](http://openvideoannotation.org/)
  - [Annotator Validation Plugin](https://github.com/mwasiluk/annotator-validation-plugin) - plugin to validate annotations in editor
+ - [Histogram](https://github.com/PoeticMediaLab/LacunaStories/blob/develop/sites/all/modules/custom/annotator/js/histogram.coffee) - Generates a histogram of annotation density in a document
 
 ### Backend stores
 
