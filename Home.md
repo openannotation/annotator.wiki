@@ -3,7 +3,7 @@ moved into the main repository and can be browsed at
 http://docs.annotatorjs.org/.
 
 ### Plugins (3rd party)
-
+ - [Semantic MediaWiki Plugin](https://www.mediawiki.org/wiki/Extension:Semantic_Text_Annotator) - integrates Annotator in Semantic MediaWiki to annotate wiki sites 
  - [Touch Plugin](https://github.com/aron/annotator.touch.js) - support for touch devices (iOS, Android, etc.)
  - [Offline Plugin](https://github.com/aron/annotator.offline.js) - support for working on documents while offline, using your browser's [localStorage](http://dev.w3.org/html5/webstorage/)
  - [Annotator Wordpress plugin](http://wordpress.org/extend/plugins/annotator-for-wordpress/) - installs and integrates the Annotator with your Wordpress site. ([plugin source code](https://github.com/okfn/annotator-wordpress))
